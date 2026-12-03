@@ -1,0 +1,9 @@
+# raw permits extract is 63 MB - rebuild with scripts/fetch_data.py
+data/raw/calgary_building_permits_2016_2026.csv
+__pycache__/
+*.pyc
+# Power BI temp / cache
+.pbi/
+*.pbix.bak
+**/.pbi/
+*.abf
