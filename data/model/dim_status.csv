@@ -1,0 +1,24 @@
+Status,StatusGroup,StatusGroupSort
+Application Received,In review / on hold,1
+Cancelled,Cancelled / refused / expired,4
+Completed,Completed,3
+Expired,Cancelled / refused / expired,4
+File Closed,Completed,3
+Final Phase,Under construction,2
+Hold,In review / on hold,1
+Hold - Completeness Review,In review / on hold,1
+Hold - Pending Plans Review,In review / on hold,1
+Hold - Prescreen Review,In review / on hold,1
+In Review,In review / on hold,1
+Issued Permit,Under construction,2
+New,In review / on hold,1
+Pending - Building By-Law Review,In review / on hold,1
+Pending Completeness Review,In review / on hold,1
+Pending Plans Review,In review / on hold,1
+Pending Plans Review Assignment,In review / on hold,1
+Pending Prescreen Review,In review / on hold,1
+Pre Backfill Phase,Under construction,2
+Pre Board Phase,Under construction,2
+Refused,Cancelled / refused / expired,4
+Suspended-Expired,Cancelled / refused / expired,4
+Work Restarted,Under construction,2

@@ -1,0 +1,26 @@
+relationship a71fbacf-5ca8-5391-a085-79e66d3f5969
+	fromColumn: FactPermits.AppliedDate
+	toColumn: DimDate.Date
+
+relationship b262c5bf-2c2e-5ef6-8e02-23ef6d54df2e
+	isActive: false
+	fromColumn: FactPermits.IssuedDate
+	toColumn: DimDate.Date
+
+relationship 0a421bac-3d13-5dc5-96cf-d69c72e678b0
+	isActive: false
+	fromColumn: FactPermits.CompletedDate
+	toColumn: DimDate.Date
+
+relationship 7755dfb2-6c20-5d25-81f8-3ae08cfdde7d
+	fromColumn: FactPermits.CommunityCode
+	toColumn: DimCommunity.CommunityCode
+
+relationship 7b168b3c-47ac-5b87-8a2e-610e4f05961f
+	fromColumn: FactPermits.PermitTypeKey
+	toColumn: DimPermitType.PermitTypeKey
+
+relationship 01112202-e741-5ebc-bde5-e7a9e4f462ac
+	fromColumn: FactPermits.Status
+	toColumn: DimStatus.Status
+

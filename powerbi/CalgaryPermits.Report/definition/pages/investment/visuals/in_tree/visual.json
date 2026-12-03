@@ -1,0 +1,214 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "in_tree",
+  "position": {
+    "x": 448,
+    "y": 186,
+    "z": 7000,
+    "height": 257,
+    "width": 816,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "decompositionTreeVisual",
+    "query": {
+      "queryState": {
+        "Analyze": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactPermits"
+                    }
+                  },
+                  "Property": "Est. Construction Value"
+                }
+              },
+              "queryRef": "FactPermits.Est. Construction Value",
+              "nativeQueryRef": "Est. Construction Value"
+            }
+          ]
+        },
+        "ExplainBy": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimPermitType"
+                    }
+                  },
+                  "Property": "Sector"
+                }
+              },
+              "queryRef": "DimPermitType.Sector",
+              "nativeQueryRef": "Sector",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimPermitType"
+                    }
+                  },
+                  "Property": "PermitClassGroup"
+                }
+              },
+              "queryRef": "DimPermitType.PermitClassGroup",
+              "nativeQueryRef": "PermitClassGroup",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimPermitType"
+                    }
+                  },
+                  "Property": "WorkClass"
+                }
+              },
+              "queryRef": "DimPermitType.WorkClass",
+              "nativeQueryRef": "WorkClass",
+              "active": false
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCommunity"
+                    }
+                  },
+                  "Property": "CitySector"
+                }
+              },
+              "queryRef": "DimCommunity.CitySector",
+              "nativeQueryRef": "CitySector",
+              "active": false
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "tree": [
+        {
+          "properties": {
+            "effectiveBarsPerLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "4L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'What drives construction value? (click + to drill further)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12.0D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "expansionStates": [
+      {
+        "roles": [
+          "ExplainBy"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "DimPermitType.Sector"
+            ],
+            "isCollapsed": true,
+            "isPinned": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimPermitType"
+                    }
+                  },
+                  "Property": "Sector"
+                }
+              }
+            ]
+          },
+          {
+            "queryRefs": [
+              "DimPermitType.PermitClassGroup"
+            ],
+            "isCollapsed": true,
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "DimPermitType.WorkClass"
+            ],
+            "isCollapsed": true
+          },
+          {
+            "queryRefs": [
+              "DimCommunity.CitySector"
+            ],
+            "isCollapsed": true
+          }
+        ],
+        "root": {
+          "children": [
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Residential'"
+                  }
+                }
+              ],
+              "isToggled": true
+            }
+          ]
+        }
+      }
+    ],
+    "drillFilterOtherVisuals": true
+  }
+}

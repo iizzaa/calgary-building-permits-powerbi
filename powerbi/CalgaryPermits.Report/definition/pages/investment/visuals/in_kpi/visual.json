@@ -1,0 +1,144 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "in_kpi",
+  "position": {
+    "x": 16,
+    "y": 80,
+    "z": 5000,
+    "height": 94,
+    "width": 1248,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactPermits"
+                    }
+                  },
+                  "Property": "Est. Construction Value"
+                }
+              },
+              "queryRef": "FactPermits.Est. Construction Value",
+              "nativeQueryRef": "Est. Construction Value",
+              "displayName": "Est. construction value"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactPermits"
+                    }
+                  },
+                  "Property": "Median Project Value"
+                }
+              },
+              "queryRef": "FactPermits.Median Project Value",
+              "nativeQueryRef": "Median Project Value",
+              "displayName": "Median project"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactPermits"
+                    }
+                  },
+                  "Property": "Large Projects ($10M+)"
+                }
+              },
+              "queryRef": "FactPermits.Large Projects ($10M+)",
+              "nativeQueryRef": "Large Projects ($10M+)",
+              "displayName": "Projects $10M+"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactPermits"
+                    }
+                  },
+                  "Property": "Large Project Value Share %"
+                }
+              },
+              "queryRef": "FactPermits.Large Project Value Share %",
+              "nativeQueryRef": "Large Project Value Share %",
+              "displayName": "Value share of $10M+ projects"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "layout": [
+        {
+          "properties": {
+            "columnCount": {
+              "expr": {
+                "Literal": {
+                  "Value": "4L"
+                }
+              }
+            },
+            "style": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cards'"
+                }
+              }
+            },
+            "orientation": {
+              "expr": {
+                "Literal": {
+                  "Value": "0.0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "value": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "24.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,990 @@
+PermitTypeKey,PermitType,PermitTypeMapped,PermitClass,PermitClassGroup,Sector,WorkClass,WorkClassGroup,WorkClassMapped,HousingForm
+1,Commercial / Multi Family Project,Building,1401 - Tfy Improvements,Two Family,Residential,Addition,Improvement,Existing,Semi-detached / duplex
+2,Commercial / Multi Family Project,Building,1401 - Tfy Improvements,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+3,Commercial / Multi Family Project,Building,1401 - Tfy Improvements,Two Family,Residential,New,New,New,Semi-detached / duplex
+4,Commercial / Multi Family Project,Building,1401 - Tfy Improvements,Two Family,Residential,Repair,Improvement,Existing,Semi-detached / duplex
+5,Commercial / Multi Family Project,Building,1402 - Tfy Conversion,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+6,Commercial / Multi Family Project,Building,1402 - Tfy Conversion,Two Family,Residential,New,New,New,Semi-detached / duplex
+7,Commercial / Multi Family Project,Building,1404 - Tfy Deck,Two Family,Residential,Repair,Improvement,Existing,Semi-detached / duplex
+8,Commercial / Multi Family Project,Building,1405 - Tfy Retaining Wall,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+9,Commercial / Multi Family Project,Building,1405 - Tfy Retaining Wall,Two Family,Residential,New,New,New,Semi-detached / duplex
+10,Commercial / Multi Family Project,Building,1405 - Tfy Retaining Wall,Two Family,Residential,Repair,Improvement,Existing,Semi-detached / duplex
+11,Commercial / Multi Family Project,Building,1406 - Tfy Duplex (Up / Down),Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+12,Commercial / Multi Family Project,Building,1406 - Tfy Duplex (Up / Down),Two Family,Residential,New,New,New,Semi-detached / duplex
+13,Commercial / Multi Family Project,Building,1407 - Tfy Semi Detached (1 Unit),Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+14,Commercial / Multi Family Project,Building,1407 - Tfy Semi Detached (1 Unit),Two Family,Residential,New,New,New,Semi-detached / duplex
+15,Commercial / Multi Family Project,Building,1407 - Tfy Semi Detached (1 Unit),Two Family,Residential,Temporary,Unspecified,Unspecified,Semi-detached / duplex
+16,Commercial / Multi Family Project,Building,1408 - Tfy Semi Detached (2 Unit),Two Family,Residential,Addition,Improvement,Existing,Semi-detached / duplex
+17,Commercial / Multi Family Project,Building,1408 - Tfy Semi Detached (2 Unit),Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+18,Commercial / Multi Family Project,Building,1408 - Tfy Semi Detached (2 Unit),Two Family,Residential,New,New,New,Semi-detached / duplex
+19,Commercial / Multi Family Project,Building,1408 - Tfy Semi Detached (2 Unit),Two Family,Residential,Repair,Improvement,Existing,Semi-detached / duplex
+20,Commercial / Multi Family Project,Building,1408 - Tfy Semi Detached (2 Unit),Two Family,Residential,Temporary,Unspecified,Unspecified,Semi-detached / duplex
+21,Commercial / Multi Family Project,Building,1499 - Tfy Accessory Building,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+22,Commercial / Multi Family Project,Building,1499 - Tfy Accessory Building,Two Family,Residential,New,New,New,Semi-detached / duplex
+23,Commercial / Multi Family Project,Building,1499 - Tfy Accessory Building,Two Family,Residential,Temporary,Unspecified,Unspecified,Semi-detached / duplex
+24,Commercial / Multi Family Project,Building,1501 - Apt Improvements,Apartment,Residential,Addition,Improvement,Existing,Apartment / condo
+25,Commercial / Multi Family Project,Building,1501 - Apt Improvements,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+26,Commercial / Multi Family Project,Building,1501 - Apt Improvements,Apartment,Residential,Fire/ Security Alarm,Unspecified,Unspecified,Apartment / condo
+27,Commercial / Multi Family Project,Building,1501 - Apt Improvements,Apartment,Residential,New,New,New,Apartment / condo
+28,Commercial / Multi Family Project,Building,1501 - Apt Improvements,Apartment,Residential,Repair,Improvement,Existing,Apartment / condo
+29,Commercial / Multi Family Project,Building,1502 - Apt Conversion,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+30,Commercial / Multi Family Project,Building,1502 - Apt Conversion,Apartment,Residential,Repair,Improvement,Existing,Apartment / condo
+31,Commercial / Multi Family Project,Building,1504 - Apt Deck,Apartment,Residential,Addition,Improvement,Existing,Apartment / condo
+32,Commercial / Multi Family Project,Building,1504 - Apt Deck,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+33,Commercial / Multi Family Project,Building,1504 - Apt Deck,Apartment,Residential,Repair,Improvement,Existing,Apartment / condo
+34,Commercial / Multi Family Project,Building,1505 - Apt Retaining Wall,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+35,Commercial / Multi Family Project,Building,1505 - Apt Retaining Wall,Apartment,Residential,New,New,New,Apartment / condo
+36,Commercial / Multi Family Project,Building,1505 - Apt Retaining Wall,Apartment,Residential,Repair,Improvement,Existing,Apartment / condo
+37,Commercial / Multi Family Project,Building,1506 - Apt Apartment,Apartment,Residential,Addition,Improvement,Existing,Apartment / condo
+38,Commercial / Multi Family Project,Building,1506 - Apt Apartment,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+39,Commercial / Multi Family Project,Building,1506 - Apt Apartment,Apartment,Residential,Fire/ Security Alarm,Unspecified,Unspecified,Apartment / condo
+40,Commercial / Multi Family Project,Building,1506 - Apt Apartment,Apartment,Residential,New,New,New,Apartment / condo
+41,Commercial / Multi Family Project,Building,1506 - Apt Apartment,Apartment,Residential,Repair,Improvement,Existing,Apartment / condo
+42,Commercial / Multi Family Project,Building,1507 - Apt Triplex,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+43,Commercial / Multi Family Project,Building,1507 - Apt Triplex,Apartment,Residential,New,New,New,Apartment / condo
+44,Commercial / Multi Family Project,Building,1508 - Apt Fourplex,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+45,Commercial / Multi Family Project,Building,1508 - Apt Fourplex,Apartment,Residential,New,New,New,Apartment / condo
+46,Commercial / Multi Family Project,Building,1508 - Apt Fourplex,Apartment,Residential,Repair,Improvement,Existing,Apartment / condo
+47,Commercial / Multi Family Project,Building,1599 - Apt Accessory Building,Apartment,Residential,Addition,Improvement,Existing,Apartment / condo
+48,Commercial / Multi Family Project,Building,1599 - Apt Accessory Building,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+49,Commercial / Multi Family Project,Building,1599 - Apt Accessory Building,Apartment,Residential,New,New,New,Apartment / condo
+50,Commercial / Multi Family Project,Building,1599 - Apt Accessory Building,Apartment,Residential,Repair,Improvement,Existing,Apartment / condo
+51,Commercial / Multi Family Project,Building,1599 - Apt Accessory Building,Apartment,Residential,Temporary,Unspecified,Unspecified,Apartment / condo
+52,Commercial / Multi Family Project,Building,1601 - Ths Improvements,Townhouse,Residential,Addition,Improvement,Existing,Townhouse / rowhouse
+53,Commercial / Multi Family Project,Building,1601 - Ths Improvements,Townhouse,Residential,Alteration,Improvement,Existing,Townhouse / rowhouse
+54,Commercial / Multi Family Project,Building,1601 - Ths Improvements,Townhouse,Residential,New,New,New,Townhouse / rowhouse
+55,Commercial / Multi Family Project,Building,1601 - Ths Improvements,Townhouse,Residential,Repair,Improvement,Existing,Townhouse / rowhouse
+56,Commercial / Multi Family Project,Building,1602 - Ths Conversion,Townhouse,Residential,New,New,New,Townhouse / rowhouse
+57,Commercial / Multi Family Project,Building,1603 - Ths Fireplace,Townhouse,Residential,New,New,New,Townhouse / rowhouse
+58,Commercial / Multi Family Project,Building,1604 - Ths Deck,Townhouse,Residential,Alteration,Improvement,Existing,Townhouse / rowhouse
+59,Commercial / Multi Family Project,Building,1604 - Ths Deck,Townhouse,Residential,Repair,Improvement,Existing,Townhouse / rowhouse
+60,Commercial / Multi Family Project,Building,1605 - Ths Retaining Wall,Townhouse,Residential,Addition,Improvement,Existing,Townhouse / rowhouse
+61,Commercial / Multi Family Project,Building,1605 - Ths Retaining Wall,Townhouse,Residential,Alteration,Improvement,Existing,Townhouse / rowhouse
+62,Commercial / Multi Family Project,Building,1605 - Ths Retaining Wall,Townhouse,Residential,New,New,New,Townhouse / rowhouse
+63,Commercial / Multi Family Project,Building,1605 - Ths Retaining Wall,Townhouse,Residential,Repair,Improvement,Existing,Townhouse / rowhouse
+64,Commercial / Multi Family Project,Building,1606 - Ths Townhouse,Townhouse,Residential,Addition,Improvement,Existing,Townhouse / rowhouse
+65,Commercial / Multi Family Project,Building,1606 - Ths Townhouse,Townhouse,Residential,Alteration,Improvement,Existing,Townhouse / rowhouse
+66,Commercial / Multi Family Project,Building,1606 - Ths Townhouse,Townhouse,Residential,Fire/ Security Alarm,Unspecified,Unspecified,Townhouse / rowhouse
+67,Commercial / Multi Family Project,Building,1606 - Ths Townhouse,Townhouse,Residential,New,New,New,Townhouse / rowhouse
+68,Commercial / Multi Family Project,Building,1606 - Ths Townhouse,Townhouse,Residential,Repair,Improvement,Existing,Townhouse / rowhouse
+69,Commercial / Multi Family Project,Building,1606 - Ths Townhouse,Townhouse,Residential,Temporary,Unspecified,Unspecified,Townhouse / rowhouse
+70,Commercial / Multi Family Project,Building,1699 - Ths Accessory Building,Townhouse,Residential,Alteration,Improvement,Existing,Townhouse / rowhouse
+71,Commercial / Multi Family Project,Building,1699 - Ths Accessory Building,Townhouse,Residential,New,New,New,Townhouse / rowhouse
+72,Commercial / Multi Family Project,Building,1699 - Ths Accessory Building,Townhouse,Residential,Repair,Improvement,Existing,Townhouse / rowhouse
+73,Commercial / Multi Family Project,Building,1699 - Ths Accessory Building,Townhouse,Residential,Temporary,Unspecified,Unspecified,Townhouse / rowhouse
+74,Commercial / Multi Family Project,Building,1701 - Rhs Improvements,Unspecified,Residential,Addition,Improvement,Existing,Other
+75,Commercial / Multi Family Project,Building,1701 - Rhs Improvements,Unspecified,Residential,Alteration,Improvement,Existing,Other
+76,Commercial / Multi Family Project,Building,1701 - Rhs Improvements,Unspecified,Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+77,Commercial / Multi Family Project,Building,1702 - Rhs Conversion,Unspecified,Residential,Addition,Improvement,Existing,Other
+78,Commercial / Multi Family Project,Building,1702 - Rhs Conversion,Unspecified,Residential,Alteration,Improvement,Existing,Other
+79,Commercial / Multi Family Project,Building,1704 - Rhs Deck,Unspecified,Residential,Alteration,Improvement,Existing,Other
+80,Commercial / Multi Family Project,Building,1704 - Rhs Deck,Unspecified,Residential,Repair,Improvement,Existing,Other
+81,Commercial / Multi Family Project,Building,1705 - Rhs Retaining Wall,Unspecified,Residential,Addition,Improvement,Existing,Other
+82,Commercial / Multi Family Project,Building,1705 - Rhs Retaining Wall,Unspecified,Residential,Alteration,Improvement,Existing,Other
+83,Commercial / Multi Family Project,Building,1705 - Rhs Retaining Wall,Unspecified,Residential,New,New,New,Other
+84,Commercial / Multi Family Project,Building,1705 - Rhs Retaining Wall,Unspecified,Residential,Repair,Improvement,Existing,Other
+85,Commercial / Multi Family Project,Building,1706 - Rhs Rowhouse,Unspecified,Residential,Addition,Improvement,Existing,Other
+86,Commercial / Multi Family Project,Building,1706 - Rhs Rowhouse,Unspecified,Residential,Alteration,Improvement,Existing,Other
+87,Commercial / Multi Family Project,Building,1706 - Rhs Rowhouse,Unspecified,Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+88,Commercial / Multi Family Project,Building,1706 - Rhs Rowhouse,Unspecified,Residential,New,New,New,Other
+89,Commercial / Multi Family Project,Building,1706 - Rhs Rowhouse,Unspecified,Residential,Repair,Improvement,Existing,Other
+90,Commercial / Multi Family Project,Building,1706 - Rhs Rowhouse,Unspecified,Residential,Temporary,Unspecified,Unspecified,Other
+91,Commercial / Multi Family Project,Building,1799 - Rhs Accessory Building,Unspecified,Residential,Addition,Improvement,Existing,Other
+92,Commercial / Multi Family Project,Building,1799 - Rhs Accessory Building,Unspecified,Residential,Alteration,Improvement,Existing,Other
+93,Commercial / Multi Family Project,Building,1799 - Rhs Accessory Building,Unspecified,Residential,New,New,New,Other
+94,Commercial / Multi Family Project,Building,1799 - Rhs Accessory Building,Unspecified,Residential,Repair,Improvement,Existing,Other
+95,Commercial / Multi Family Project,Building,1799 - Rhs Accessory Building,Unspecified,Residential,Temporary,Unspecified,Unspecified,Other
+96,Commercial / Multi Family Project,Building,2102 - Aircraft Prod,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+97,Commercial / Multi Family Project,Building,2103 - Auto Prod,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+98,Commercial / Multi Family Project,Building,2103 - Auto Prod,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+99,Commercial / Multi Family Project,Building,2104 - Bakery,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+100,Commercial / Multi Family Project,Building,2104 - Bakery,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+101,Commercial / Multi Family Project,Building,2104 - Bakery,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+102,Commercial / Multi Family Project,Building,2104 - Bakery,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+103,Commercial / Multi Family Project,Building,2105 - Brewery/Distillery,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+104,Commercial / Multi Family Project,Building,2105 - Brewery/Distillery,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+105,Commercial / Multi Family Project,Building,2105 - Brewery/Distillery,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+106,Commercial / Multi Family Project,Building,2105 - Brewery/Distillery,Industrial,Non-Residential,New,New,New,Other
+107,Commercial / Multi Family Project,Building,2105 - Brewery/Distillery,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+108,Commercial / Multi Family Project,Building,2106 - Building Prod,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+109,Commercial / Multi Family Project,Building,2110 - Dairy Prod,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+110,Commercial / Multi Family Project,Building,2110 - Dairy Prod,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+111,Commercial / Multi Family Project,Building,2111 - Fish Prod,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+112,Commercial / Multi Family Project,Building,2114 - Meat Packing Plant,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+113,Commercial / Multi Family Project,Building,2114 - Meat Packing Plant,Industrial,Non-Residential,New,New,New,Other
+114,Commercial / Multi Family Project,Building,2115 - Machine Shop,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+115,Commercial / Multi Family Project,Building,2115 - Machine Shop,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+116,Commercial / Multi Family Project,Building,2115 - Machine Shop,Industrial,Non-Residential,New,New,New,Other
+117,Commercial / Multi Family Project,Building,2117 - Printing Plant,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+118,Commercial / Multi Family Project,Building,2117 - Printing Plant,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+119,Commercial / Multi Family Project,Building,2117 - Printing Plant,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+120,Commercial / Multi Family Project,Building,2118 - Publishing,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+121,Commercial / Multi Family Project,Building,2118 - Publishing,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+122,Commercial / Multi Family Project,Building,2122 - Soft Drink Plant,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+123,Commercial / Multi Family Project,Building,2122 - Soft Drink Plant,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+124,Commercial / Multi Family Project,Building,2123 - Workshop,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+125,Commercial / Multi Family Project,Building,2123 - Workshop,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+126,Commercial / Multi Family Project,Building,2123 - Workshop,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+127,Commercial / Multi Family Project,Building,2123 - Workshop,Industrial,Non-Residential,New,New,New,Other
+128,Commercial / Multi Family Project,Building,2123 - Workshop,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+129,Commercial / Multi Family Project,Building,2124 - Laboratory,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+130,Commercial / Multi Family Project,Building,2124 - Laboratory,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+131,Commercial / Multi Family Project,Building,2124 - Laboratory,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+132,Commercial / Multi Family Project,Building,2125 - Food Products,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+133,Commercial / Multi Family Project,Building,2125 - Food Products,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+134,Commercial / Multi Family Project,Building,2125 - Food Products,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+135,Commercial / Multi Family Project,Building,2125 - Food Products,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+136,Commercial / Multi Family Project,Building,2126 - Furniture Refinishing,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+137,Commercial / Multi Family Project,Building,2127 - Electronic Repair,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+138,Commercial / Multi Family Project,Building,2128 - Silk Screen Printing,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+139,Commercial / Multi Family Project,Building,2199 - Indust/Manufacture Misc.,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+140,Commercial / Multi Family Project,Building,2199 - Indust/Manufacture Misc.,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+141,Commercial / Multi Family Project,Building,2199 - Indust/Manufacture Misc.,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+142,Commercial / Multi Family Project,Building,2199 - Indust/Manufacture Misc.,Industrial,Non-Residential,New,New,New,Other
+143,Commercial / Multi Family Project,Building,2199 - Indust/Manufacture Misc.,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+144,Commercial / Multi Family Project,Building,2199 - Indust/Manufacture Misc.,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+145,Commercial / Multi Family Project,Building,2202 - Craneway,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+146,Commercial / Multi Family Project,Building,2203 - Tower,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+147,Commercial / Multi Family Project,Building,2203 - Tower,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+148,Commercial / Multi Family Project,Building,2203 - Tower,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+149,Commercial / Multi Family Project,Building,2203 - Tower,Industrial,Non-Residential,New,New,New,Other
+150,Commercial / Multi Family Project,Building,2203 - Tower,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+151,Commercial / Multi Family Project,Building,2299 - Engineer/Manufacture Misc.,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+152,Commercial / Multi Family Project,Building,2299 - Engineer/Manufacture Misc.,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+153,Commercial / Multi Family Project,Building,2301 - Aircraft Hangar,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+154,Commercial / Multi Family Project,Building,2301 - Aircraft Hangar,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+155,Commercial / Multi Family Project,Building,2301 - Aircraft Hangar,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+156,Commercial / Multi Family Project,Building,2301 - Aircraft Hangar,Industrial,Non-Residential,New,New,New,Other
+157,Commercial / Multi Family Project,Building,2302 - Auto Rental,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+158,Commercial / Multi Family Project,Building,2302 - Auto Rental,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+159,Commercial / Multi Family Project,Building,2302 - Auto Rental,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+160,Commercial / Multi Family Project,Building,2302 - Auto Rental,Industrial,Non-Residential,New,New,New,Other
+161,Commercial / Multi Family Project,Building,2303 - Bridge (+15),Industrial,Non-Residential,Addition,Improvement,Existing,Other
+162,Commercial / Multi Family Project,Building,2303 - Bridge (+15),Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+163,Commercial / Multi Family Project,Building,2303 - Bridge (+15),Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+164,Commercial / Multi Family Project,Building,2303 - Bridge (+15),Industrial,Non-Residential,New,New,New,Other
+165,Commercial / Multi Family Project,Building,2303 - Bridge (+15),Industrial,Non-Residential,Repair,Improvement,Existing,Other
+166,Commercial / Multi Family Project,Building,2306 - Parking Garage,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+167,Commercial / Multi Family Project,Building,2306 - Parking Garage,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+168,Commercial / Multi Family Project,Building,2306 - Parking Garage,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+169,Commercial / Multi Family Project,Building,2306 - Parking Garage,Industrial,Non-Residential,New,New,New,Other
+170,Commercial / Multi Family Project,Building,2306 - Parking Garage,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+171,Commercial / Multi Family Project,Building,2306 - Parking Garage,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+172,Commercial / Multi Family Project,Building,2307 - Railway Shop,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+173,Commercial / Multi Family Project,Building,2308 - Terminal-Air,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+174,Commercial / Multi Family Project,Building,2308 - Terminal-Air,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+175,Commercial / Multi Family Project,Building,2308 - Terminal-Air,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+176,Commercial / Multi Family Project,Building,2308 - Terminal-Air,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+177,Commercial / Multi Family Project,Building,2308 - Terminal-Air,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+178,Commercial / Multi Family Project,Building,2309 - Terminal-Bus,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+179,Commercial / Multi Family Project,Building,2309 - Terminal-Bus,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+180,Commercial / Multi Family Project,Building,2309 - Terminal-Bus,Industrial,Non-Residential,New,New,New,Other
+181,Commercial / Multi Family Project,Building,2310 - Terminal-Train,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+182,Commercial / Multi Family Project,Building,2310 - Terminal-Train,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+183,Commercial / Multi Family Project,Building,2310 - Terminal-Train,Industrial,Non-Residential,New,New,New,Other
+184,Commercial / Multi Family Project,Building,2310 - Terminal-Train,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+185,Commercial / Multi Family Project,Building,2311 - Terminal-Truck,Industrial,Non-Residential,New,New,New,Other
+186,Commercial / Multi Family Project,Building,2312 - Travel Agency,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+187,Commercial / Multi Family Project,Building,2349 - Indust/Transportation Misc.,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+188,Commercial / Multi Family Project,Building,2349 - Indust/Transportation Misc.,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+189,Commercial / Multi Family Project,Building,2349 - Indust/Transportation Misc.,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+190,Commercial / Multi Family Project,Building,2349 - Indust/Transportation Misc.,Industrial,Non-Residential,New,New,New,Other
+191,Commercial / Multi Family Project,Building,2349 - Indust/Transportation Misc.,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+192,Commercial / Multi Family Project,Building,2351 - Radio Station,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+193,Commercial / Multi Family Project,Building,2351 - Radio Station,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+194,Commercial / Multi Family Project,Building,2352 - Telephone Exchange,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+195,Commercial / Multi Family Project,Building,2352 - Telephone Exchange,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+196,Commercial / Multi Family Project,Building,2354 - Tv Studio-No Seats,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+197,Commercial / Multi Family Project,Building,2379 - Indust/Communication Misc.,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+198,Commercial / Multi Family Project,Building,2379 - Indust/Communication Misc.,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+199,Commercial / Multi Family Project,Building,2379 - Indust/Communication Misc.,Industrial,Non-Residential,New,New,New,Other
+200,Commercial / Multi Family Project,Building,2379 - Indust/Communication Misc.,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+201,Commercial / Multi Family Project,Building,2381 - Gas Regulating Station,Industrial,Non-Residential,New,New,New,Other
+202,Commercial / Multi Family Project,Building,2382 - Water Pumping Station,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+203,Commercial / Multi Family Project,Building,2382 - Water Pumping Station,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+204,Commercial / Multi Family Project,Building,2382 - Water Pumping Station,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+205,Commercial / Multi Family Project,Building,2382 - Water Pumping Station,Industrial,Non-Residential,New,New,New,Other
+206,Commercial / Multi Family Project,Building,2382 - Water Pumping Station,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+207,Commercial / Multi Family Project,Building,2399 - Indust/Utility Misc.,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+208,Commercial / Multi Family Project,Building,2399 - Indust/Utility Misc.,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+209,Commercial / Multi Family Project,Building,2399 - Indust/Utility Misc.,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+210,Commercial / Multi Family Project,Building,2399 - Indust/Utility Misc.,Industrial,Non-Residential,New,New,New,Other
+211,Commercial / Multi Family Project,Building,2399 - Indust/Utility Misc.,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+212,Commercial / Multi Family Project,Building,2399 - Indust/Utility Misc.,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+213,Commercial / Multi Family Project,Building,2401 - Filtration Plant,Industrial,Non-Residential,New,New,New,Other
+214,Commercial / Multi Family Project,Building,2403 - Generating Plant,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+215,Commercial / Multi Family Project,Building,2403 - Generating Plant,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+216,Commercial / Multi Family Project,Building,2403 - Generating Plant,Industrial,Non-Residential,New,New,New,Other
+217,Commercial / Multi Family Project,Building,2403 - Generating Plant,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+218,Commercial / Multi Family Project,Building,2404 - Radio/Tv Tower,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+219,Commercial / Multi Family Project,Building,2404 - Radio/Tv Tower,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+220,Commercial / Multi Family Project,Building,2404 - Radio/Tv Tower,Industrial,Non-Residential,New,New,New,Other
+221,Commercial / Multi Family Project,Building,2404 - Radio/Tv Tower,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+222,Commercial / Multi Family Project,Building,2408 - Sewage Station,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+223,Commercial / Multi Family Project,Building,2408 - Sewage Station,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+224,Commercial / Multi Family Project,Building,2408 - Sewage Station,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+225,Commercial / Multi Family Project,Building,2408 - Sewage Station,Industrial,Non-Residential,New,New,New,Other
+226,Commercial / Multi Family Project,Building,2409 - Electric Substation,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+227,Commercial / Multi Family Project,Building,2409 - Electric Substation,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+228,Commercial / Multi Family Project,Building,2409 - Electric Substation,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+229,Commercial / Multi Family Project,Building,2409 - Electric Substation,Industrial,Non-Residential,New,New,New,Other
+230,Commercial / Multi Family Project,Building,2409 - Electric Substation,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+231,Commercial / Multi Family Project,Building,2410 - Transformer,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+232,Commercial / Multi Family Project,Building,2410 - Transformer,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+233,Commercial / Multi Family Project,Building,2410 - Transformer,Industrial,Non-Residential,New,New,New,Other
+234,Commercial / Multi Family Project,Building,2410 - Transformer,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+235,Commercial / Multi Family Project,Building,2411 - Sewage Treatment,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+236,Commercial / Multi Family Project,Building,2411 - Sewage Treatment,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+237,Commercial / Multi Family Project,Building,2411 - Sewage Treatment,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+238,Commercial / Multi Family Project,Building,2411 - Sewage Treatment,Industrial,Non-Residential,New,New,New,Other
+239,Commercial / Multi Family Project,Building,2411 - Sewage Treatment,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+240,Commercial / Multi Family Project,Building,2497 - Engineer/Utility Misc.,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+241,Commercial / Multi Family Project,Building,2497 - Engineer/Utility Misc.,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+242,Commercial / Multi Family Project,Building,2497 - Engineer/Utility Misc.,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+243,Commercial / Multi Family Project,Building,2497 - Engineer/Utility Misc.,Industrial,Non-Residential,New,New,New,Other
+244,Commercial / Multi Family Project,Building,2497 - Engineer/Utility Misc.,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+245,Commercial / Multi Family Project,Building,2497 - Engineer/Utility Misc.,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+246,Commercial / Multi Family Project,Building,2498 - Engineer/Communication Misc.,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+247,Commercial / Multi Family Project,Building,2499 - Engineer/Utility Misc.,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+248,Commercial / Multi Family Project,Building,2499 - Engineer/Utility Misc.,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+249,Commercial / Multi Family Project,Building,2499 - Engineer/Utility Misc.,Industrial,Non-Residential,New,New,New,Other
+250,Commercial / Multi Family Project,Building,2501 - Animal Husbandry,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+251,Commercial / Multi Family Project,Building,2501 - Animal Husbandry,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+252,Commercial / Multi Family Project,Building,2501 - Animal Husbandry,Industrial,Non-Residential,New,New,New,Other
+253,Commercial / Multi Family Project,Building,2502 - Experimental Farm,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+254,Commercial / Multi Family Project,Building,2504 - Greenhouse/Nursery,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+255,Commercial / Multi Family Project,Building,2504 - Greenhouse/Nursery,Industrial,Non-Residential,New,New,New,Other
+256,Commercial / Multi Family Project,Building,2504 - Greenhouse/Nursery,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+257,Commercial / Multi Family Project,Building,2505 - Kennel,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+258,Commercial / Multi Family Project,Building,2505 - Kennel,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+259,Commercial / Multi Family Project,Building,2506 - Stockyard,Industrial,Non-Residential,New,New,New,Other
+260,Commercial / Multi Family Project,Building,2506 - Stockyard,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+261,Commercial / Multi Family Project,Building,2507 - Veterinary Clinic,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+262,Commercial / Multi Family Project,Building,2507 - Veterinary Clinic,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+263,Commercial / Multi Family Project,Building,2507 - Veterinary Clinic,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+264,Commercial / Multi Family Project,Building,2507 - Veterinary Clinic,Industrial,Non-Residential,New,New,New,Other
+265,Commercial / Multi Family Project,Building,2599 - Indust/Agriculture/Forestry Misc.,Industrial,Non-Residential,Addition,Improvement,Existing,Other
+266,Commercial / Multi Family Project,Building,2599 - Indust/Agriculture/Forestry Misc.,Industrial,Non-Residential,Alteration,Improvement,Existing,Other
+267,Commercial / Multi Family Project,Building,2599 - Indust/Agriculture/Forestry Misc.,Industrial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+268,Commercial / Multi Family Project,Building,2599 - Indust/Agriculture/Forestry Misc.,Industrial,Non-Residential,New,New,New,Other
+269,Commercial / Multi Family Project,Building,2599 - Indust/Agriculture/Forestry Misc.,Industrial,Non-Residential,Repair,Improvement,Existing,Other
+270,Commercial / Multi Family Project,Building,2599 - Indust/Agriculture/Forestry Misc.,Industrial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+271,Commercial / Multi Family Project,Building,3101 - Department Store,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+272,Commercial / Multi Family Project,Building,3101 - Department Store,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+273,Commercial / Multi Family Project,Building,3102 - Grocery Store,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+274,Commercial / Multi Family Project,Building,3102 - Grocery Store,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+275,Commercial / Multi Family Project,Building,3102 - Grocery Store,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+276,Commercial / Multi Family Project,Building,3102 - Grocery Store,Commercial,Non-Residential,New,New,New,Other
+277,Commercial / Multi Family Project,Building,3102 - Grocery Store,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+278,Commercial / Multi Family Project,Building,3103 - Kiosk,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+279,Commercial / Multi Family Project,Building,3103 - Kiosk,Commercial,Non-Residential,New,New,New,Other
+280,Commercial / Multi Family Project,Building,3103 - Kiosk,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+281,Commercial / Multi Family Project,Building,3104 - Pawnshop,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+282,Commercial / Multi Family Project,Building,3105 - Repair Shop,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+283,Commercial / Multi Family Project,Building,3105 - Repair Shop,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+284,Commercial / Multi Family Project,Building,3105 - Repair Shop,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+285,Commercial / Multi Family Project,Building,3105 - Repair Shop,Commercial,Non-Residential,New,New,New,Other
+286,Commercial / Multi Family Project,Building,3105 - Repair Shop,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+287,Commercial / Multi Family Project,Building,3106 - Retail Shop,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+288,Commercial / Multi Family Project,Building,3106 - Retail Shop,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+289,Commercial / Multi Family Project,Building,3106 - Retail Shop,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+290,Commercial / Multi Family Project,Building,3106 - Retail Shop,Commercial,Non-Residential,New,New,New,Other
+291,Commercial / Multi Family Project,Building,3106 - Retail Shop,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+292,Commercial / Multi Family Project,Building,3106 - Retail Shop,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+293,Commercial / Multi Family Project,Building,3107 - Shopping Centre,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+294,Commercial / Multi Family Project,Building,3107 - Shopping Centre,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+295,Commercial / Multi Family Project,Building,3107 - Shopping Centre,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+296,Commercial / Multi Family Project,Building,3107 - Shopping Centre,Commercial,Non-Residential,New,New,New,Other
+297,Commercial / Multi Family Project,Building,3107 - Shopping Centre,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+298,Commercial / Multi Family Project,Building,3108 - Liquor Store,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+299,Commercial / Multi Family Project,Building,3108 - Liquor Store,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+300,Commercial / Multi Family Project,Building,3108 - Liquor Store,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+301,Commercial / Multi Family Project,Building,3108 - Liquor Store,Commercial,Non-Residential,New,New,New,Other
+302,Commercial / Multi Family Project,Building,3108 - Liquor Store,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+303,Commercial / Multi Family Project,Building,3109 - Retail Food Store,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+304,Commercial / Multi Family Project,Building,3109 - Retail Food Store,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+305,Commercial / Multi Family Project,Building,3109 - Retail Food Store,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+306,Commercial / Multi Family Project,Building,3109 - Retail Food Store,Commercial,Non-Residential,New,New,New,Other
+307,Commercial / Multi Family Project,Building,3109 - Retail Food Store,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+308,Commercial / Multi Family Project,Building,3109 - Retail Food Store,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+309,Commercial / Multi Family Project,Building,3111 - Warehouse Stores,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+310,Commercial / Multi Family Project,Building,3111 - Warehouse Stores,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+311,Commercial / Multi Family Project,Building,3111 - Warehouse Stores,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+312,Commercial / Multi Family Project,Building,3111 - Warehouse Stores,Commercial,Non-Residential,New,New,New,Other
+313,Commercial / Multi Family Project,Building,3111 - Warehouse Stores,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+314,Commercial / Multi Family Project,Building,3199 - Trade/Retail/Wholesale Misc.,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+315,Commercial / Multi Family Project,Building,3199 - Trade/Retail/Wholesale Misc.,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+316,Commercial / Multi Family Project,Building,3199 - Trade/Retail/Wholesale Misc.,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+317,Commercial / Multi Family Project,Building,3199 - Trade/Retail/Wholesale Misc.,Commercial,Non-Residential,New,New,New,Other
+318,Commercial / Multi Family Project,Building,3199 - Trade/Retail/Wholesale Misc.,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+319,Commercial / Multi Family Project,Building,3199 - Trade/Retail/Wholesale Misc.,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+320,Commercial / Multi Family Project,Building,3202 - Grain Elevator,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+321,Commercial / Multi Family Project,Building,3203 - Warehouse,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+322,Commercial / Multi Family Project,Building,3203 - Warehouse,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+323,Commercial / Multi Family Project,Building,3203 - Warehouse,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+324,Commercial / Multi Family Project,Building,3203 - Warehouse,Commercial,Non-Residential,New,New,New,Other
+325,Commercial / Multi Family Project,Building,3203 - Warehouse,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+326,Commercial / Multi Family Project,Building,3203 - Warehouse,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+327,Commercial / Multi Family Project,Building,3204 - Warehouse/Office,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+328,Commercial / Multi Family Project,Building,3204 - Warehouse/Office,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+329,Commercial / Multi Family Project,Building,3204 - Warehouse/Office,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+330,Commercial / Multi Family Project,Building,3204 - Warehouse/Office,Commercial,Non-Residential,New,New,New,Other
+331,Commercial / Multi Family Project,Building,3204 - Warehouse/Office,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+332,Commercial / Multi Family Project,Building,3204 - Warehouse/Office,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+333,Commercial / Multi Family Project,Building,3205 - Storage Hazardous Material,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+334,Commercial / Multi Family Project,Building,3205 - Storage Hazardous Material,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+335,Commercial / Multi Family Project,Building,3205 - Storage Hazardous Material,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+336,Commercial / Multi Family Project,Building,3299 - Storage/Warehouse Misc.,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+337,Commercial / Multi Family Project,Building,3299 - Storage/Warehouse Misc.,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+338,Commercial / Multi Family Project,Building,3299 - Storage/Warehouse Misc.,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+339,Commercial / Multi Family Project,Building,3299 - Storage/Warehouse Misc.,Commercial,Non-Residential,New,New,New,Other
+340,Commercial / Multi Family Project,Building,3299 - Storage/Warehouse Misc.,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+341,Commercial / Multi Family Project,Building,3299 - Storage/Warehouse Misc.,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+342,Commercial / Multi Family Project,Building,3301 - Car Wash,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+343,Commercial / Multi Family Project,Building,3301 - Car Wash,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+344,Commercial / Multi Family Project,Building,3301 - Car Wash,Commercial,Non-Residential,New,New,New,Other
+345,Commercial / Multi Family Project,Building,3302 - Dealership,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+346,Commercial / Multi Family Project,Building,3302 - Dealership,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+347,Commercial / Multi Family Project,Building,3302 - Dealership,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+348,Commercial / Multi Family Project,Building,3302 - Dealership,Commercial,Non-Residential,New,New,New,Other
+349,Commercial / Multi Family Project,Building,3302 - Dealership,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+350,Commercial / Multi Family Project,Building,3303 - Gas Bar,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+351,Commercial / Multi Family Project,Building,3303 - Gas Bar,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+352,Commercial / Multi Family Project,Building,3303 - Gas Bar,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+353,Commercial / Multi Family Project,Building,3303 - Gas Bar,Commercial,Non-Residential,New,New,New,Other
+354,Commercial / Multi Family Project,Building,3303 - Gas Bar,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+355,Commercial / Multi Family Project,Building,3304 - Repair Garage,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+356,Commercial / Multi Family Project,Building,3304 - Repair Garage,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+357,Commercial / Multi Family Project,Building,3304 - Repair Garage,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+358,Commercial / Multi Family Project,Building,3304 - Repair Garage,Commercial,Non-Residential,New,New,New,Other
+359,Commercial / Multi Family Project,Building,3304 - Repair Garage,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+360,Commercial / Multi Family Project,Building,3305 - Service Station,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+361,Commercial / Multi Family Project,Building,3305 - Service Station,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+362,Commercial / Multi Family Project,Building,3305 - Service Station,Commercial,Non-Residential,New,New,New,Other
+363,Commercial / Multi Family Project,Building,3305 - Service Station,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+364,Commercial / Multi Family Project,Building,3306 - Paint Shop,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+365,Commercial / Multi Family Project,Building,3306 - Paint Shop,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+366,Commercial / Multi Family Project,Building,3306 - Paint Shop,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+367,Commercial / Multi Family Project,Building,3399 - Motor-Vehicle Misc.,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+368,Commercial / Multi Family Project,Building,3399 - Motor-Vehicle Misc.,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+369,Commercial / Multi Family Project,Building,3399 - Motor-Vehicle Misc.,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+370,Commercial / Multi Family Project,Building,3399 - Motor-Vehicle Misc.,Commercial,Non-Residential,New,New,New,Other
+371,Commercial / Multi Family Project,Building,3399 - Motor-Vehicle Misc.,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+372,Commercial / Multi Family Project,Building,3399 - Motor-Vehicle Misc.,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+373,Commercial / Multi Family Project,Building,3401 - Bank,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+374,Commercial / Multi Family Project,Building,3401 - Bank,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+375,Commercial / Multi Family Project,Building,3401 - Bank,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+376,Commercial / Multi Family Project,Building,3401 - Bank,Commercial,Non-Residential,New,New,New,Other
+377,Commercial / Multi Family Project,Building,3401 - Bank,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+378,Commercial / Multi Family Project,Building,3401 - Bank,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+379,Commercial / Multi Family Project,Building,3402 - Office,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+380,Commercial / Multi Family Project,Building,3402 - Office,Commercial,Non-Residential,Air Conditioning,Improvement,Existing,Other
+381,Commercial / Multi Family Project,Building,3402 - Office,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+382,Commercial / Multi Family Project,Building,3402 - Office,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+383,Commercial / Multi Family Project,Building,3402 - Office,Commercial,Non-Residential,New,New,New,Other
+384,Commercial / Multi Family Project,Building,3402 - Office,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+385,Commercial / Multi Family Project,Building,3402 - Office,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+386,Commercial / Multi Family Project,Building,3402 - Office,Commercial,Non-Residential,Unspecified,Unspecified,Unspecified,Other
+387,Commercial / Multi Family Project,Building,"3403 - Office, Medical",Commercial,Non-Residential,Addition,Improvement,Existing,Other
+388,Commercial / Multi Family Project,Building,"3403 - Office, Medical",Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+389,Commercial / Multi Family Project,Building,"3403 - Office, Medical",Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+390,Commercial / Multi Family Project,Building,"3403 - Office, Medical",Commercial,Non-Residential,New,New,New,Other
+391,Commercial / Multi Family Project,Building,"3403 - Office, Medical",Commercial,Non-Residential,Repair,Improvement,Existing,Other
+392,Commercial / Multi Family Project,Building,3499 - Office/Bank/Professional Misc.,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+393,Commercial / Multi Family Project,Building,3499 - Office/Bank/Professional Misc.,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+394,Commercial / Multi Family Project,Building,3499 - Office/Bank/Professional Misc.,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+395,Commercial / Multi Family Project,Building,3499 - Office/Bank/Professional Misc.,Commercial,Non-Residential,New,New,New,Other
+396,Commercial / Multi Family Project,Building,3499 - Office/Bank/Professional Misc.,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+397,Commercial / Multi Family Project,Building,3499 - Office/Bank/Professional Misc.,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+398,Commercial / Multi Family Project,Building,3501 - Amusement Arcade,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+399,Commercial / Multi Family Project,Building,3502 - Arena,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+400,Commercial / Multi Family Project,Building,3502 - Arena,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+401,Commercial / Multi Family Project,Building,3502 - Arena,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+402,Commercial / Multi Family Project,Building,3502 - Arena,Commercial,Non-Residential,New,New,New,Other
+403,Commercial / Multi Family Project,Building,3502 - Arena,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+404,Commercial / Multi Family Project,Building,3502 - Arena,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+405,Commercial / Multi Family Project,Building,3503 - Auditorium,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+406,Commercial / Multi Family Project,Building,3503 - Auditorium,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+407,Commercial / Multi Family Project,Building,3503 - Auditorium,Commercial,Non-Residential,New,New,New,Other
+408,Commercial / Multi Family Project,Building,3504 - Billiard Parlour,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+409,Commercial / Multi Family Project,Building,3505 - Bowling Alley,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+410,Commercial / Multi Family Project,Building,3506 - Clubhouse,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+411,Commercial / Multi Family Project,Building,3506 - Clubhouse,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+412,Commercial / Multi Family Project,Building,3506 - Clubhouse,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+413,Commercial / Multi Family Project,Building,3506 - Clubhouse,Commercial,Non-Residential,New,New,New,Other
+414,Commercial / Multi Family Project,Building,3506 - Clubhouse,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+415,Commercial / Multi Family Project,Building,3506 - Clubhouse,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+416,Commercial / Multi Family Project,Building,3507 - Community Centre,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+417,Commercial / Multi Family Project,Building,3507 - Community Centre,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+418,Commercial / Multi Family Project,Building,3507 - Community Centre,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+419,Commercial / Multi Family Project,Building,3507 - Community Centre,Commercial,Non-Residential,New,New,New,Other
+420,Commercial / Multi Family Project,Building,3507 - Community Centre,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+421,Commercial / Multi Family Project,Building,3507 - Community Centre,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+422,Commercial / Multi Family Project,Building,3508 - Exhibition Building,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+423,Commercial / Multi Family Project,Building,3508 - Exhibition Building,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+424,Commercial / Multi Family Project,Building,3508 - Exhibition Building,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+425,Commercial / Multi Family Project,Building,3508 - Exhibition Building,Commercial,Non-Residential,New,New,New,Other
+426,Commercial / Multi Family Project,Building,3508 - Exhibition Building,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+427,Commercial / Multi Family Project,Building,3509 - Gaming Establishment,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+428,Commercial / Multi Family Project,Building,3509 - Gaming Establishment,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+429,Commercial / Multi Family Project,Building,3509 - Gaming Establishment,Commercial,Non-Residential,New,New,New,Other
+430,Commercial / Multi Family Project,Building,3510 - Recreation Facility,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+431,Commercial / Multi Family Project,Building,3510 - Recreation Facility,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+432,Commercial / Multi Family Project,Building,3510 - Recreation Facility,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+433,Commercial / Multi Family Project,Building,3510 - Recreation Facility,Commercial,Non-Residential,New,New,New,Other
+434,Commercial / Multi Family Project,Building,3510 - Recreation Facility,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+435,Commercial / Multi Family Project,Building,3510 - Recreation Facility,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+436,Commercial / Multi Family Project,Building,3511 - Stadium,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+437,Commercial / Multi Family Project,Building,3511 - Stadium,Commercial,Non-Residential,New,New,New,Other
+438,Commercial / Multi Family Project,Building,3511 - Stadium,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+439,Commercial / Multi Family Project,Building,3512 - Swimming Pool,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+440,Commercial / Multi Family Project,Building,3512 - Swimming Pool,Commercial,Non-Residential,New,New,New,Other
+441,Commercial / Multi Family Project,Building,3512 - Swimming Pool,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+442,Commercial / Multi Family Project,Building,3513 - Theatre,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+443,Commercial / Multi Family Project,Building,3513 - Theatre,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+444,Commercial / Multi Family Project,Building,3513 - Theatre,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+445,Commercial / Multi Family Project,Building,3513 - Theatre,Commercial,Non-Residential,New,New,New,Other
+446,Commercial / Multi Family Project,Building,3513 - Theatre,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+447,Commercial / Multi Family Project,Building,3599 - Recreation Misc.,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+448,Commercial / Multi Family Project,Building,3599 - Recreation Misc.,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+449,Commercial / Multi Family Project,Building,3599 - Recreation Misc.,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+450,Commercial / Multi Family Project,Building,3599 - Recreation Misc.,Commercial,Non-Residential,New,New,New,Other
+451,Commercial / Multi Family Project,Building,3599 - Recreation Misc.,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+452,Commercial / Multi Family Project,Building,3599 - Recreation Misc.,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+453,Commercial / Multi Family Project,Building,3601 - Boarding House,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+454,Commercial / Multi Family Project,Building,3601 - Boarding House,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+455,Commercial / Multi Family Project,Building,3603 - Cafe,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+456,Commercial / Multi Family Project,Building,3603 - Cafe,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+457,Commercial / Multi Family Project,Building,3603 - Cafe,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+458,Commercial / Multi Family Project,Building,3603 - Cafe,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+459,Commercial / Multi Family Project,Building,3604 - Cafeteria,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+460,Commercial / Multi Family Project,Building,3604 - Cafeteria,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+461,Commercial / Multi Family Project,Building,3604 - Cafeteria,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+462,Commercial / Multi Family Project,Building,3605 - Food Kiosk,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+463,Commercial / Multi Family Project,Building,3605 - Food Kiosk,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+464,Commercial / Multi Family Project,Building,3605 - Food Kiosk,Commercial,Non-Residential,New,New,New,Other
+465,Commercial / Multi Family Project,Building,3605 - Food Kiosk,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+466,Commercial / Multi Family Project,Building,3606 - Hostel,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+467,Commercial / Multi Family Project,Building,3606 - Hostel,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+468,Commercial / Multi Family Project,Building,3607 - Hotel/Motel,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+469,Commercial / Multi Family Project,Building,3607 - Hotel/Motel,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+470,Commercial / Multi Family Project,Building,3607 - Hotel/Motel,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+471,Commercial / Multi Family Project,Building,3607 - Hotel/Motel,Commercial,Non-Residential,New,New,New,Other
+472,Commercial / Multi Family Project,Building,3607 - Hotel/Motel,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+473,Commercial / Multi Family Project,Building,3608 - Restaurant,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+474,Commercial / Multi Family Project,Building,3608 - Restaurant,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+475,Commercial / Multi Family Project,Building,3608 - Restaurant,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+476,Commercial / Multi Family Project,Building,3608 - Restaurant,Commercial,Non-Residential,New,New,New,Other
+477,Commercial / Multi Family Project,Building,3608 - Restaurant,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+478,Commercial / Multi Family Project,Building,3608 - Restaurant,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+479,Commercial / Multi Family Project,Building,3609 - Restaurant - Take-Out (No Seats),Commercial,Non-Residential,Addition,Improvement,Existing,Other
+480,Commercial / Multi Family Project,Building,3609 - Restaurant - Take-Out (No Seats),Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+481,Commercial / Multi Family Project,Building,3609 - Restaurant - Take-Out (No Seats),Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+482,Commercial / Multi Family Project,Building,3609 - Restaurant - Take-Out (No Seats),Commercial,Non-Residential,Repair,Improvement,Existing,Other
+483,Commercial / Multi Family Project,Building,3609 - Restaurant - Take-Out (No Seats),Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+484,Commercial / Multi Family Project,Building,3610 - Drinking Establishment,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+485,Commercial / Multi Family Project,Building,3610 - Drinking Establishment,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+486,Commercial / Multi Family Project,Building,3610 - Drinking Establishment,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+487,Commercial / Multi Family Project,Building,3610 - Drinking Establishment,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+488,Commercial / Multi Family Project,Building,3610 - Drinking Establishment,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+489,Commercial / Multi Family Project,Building,3611 - Restaurant/Drinking Establishment,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+490,Commercial / Multi Family Project,Building,3611 - Restaurant/Drinking Establishment,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+491,Commercial / Multi Family Project,Building,3611 - Restaurant/Drinking Establishment,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+492,Commercial / Multi Family Project,Building,3611 - Restaurant/Drinking Establishment,Commercial,Non-Residential,New,New,New,Other
+493,Commercial / Multi Family Project,Building,3611 - Restaurant/Drinking Establishment,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+494,Commercial / Multi Family Project,Building,3612 - Restaurant Prior June 1 98,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+495,Commercial / Multi Family Project,Building,3612 - Restaurant Prior June 1 98,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+496,Commercial / Multi Family Project,Building,3612 - Restaurant Prior June 1 98,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+497,Commercial / Multi Family Project,Building,3612 - Restaurant Prior June 1 98,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+498,Commercial / Multi Family Project,Building,3613 - Restaurant - Licensed,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+499,Commercial / Multi Family Project,Building,3613 - Restaurant - Licensed,Commercial,Non-Residential,Air Conditioning,Improvement,Existing,Other
+500,Commercial / Multi Family Project,Building,3613 - Restaurant - Licensed,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+501,Commercial / Multi Family Project,Building,3613 - Restaurant - Licensed,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+502,Commercial / Multi Family Project,Building,3613 - Restaurant - Licensed,Commercial,Non-Residential,New,New,New,Other
+503,Commercial / Multi Family Project,Building,3613 - Restaurant - Licensed,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+504,Commercial / Multi Family Project,Building,3613 - Restaurant - Licensed,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+505,Commercial / Multi Family Project,Building,3614 - Restaurant - Licensed And Drinking Establishment,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+506,Commercial / Multi Family Project,Building,3614 - Restaurant - Licensed And Drinking Establishment,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+507,Commercial / Multi Family Project,Building,3614 - Restaurant - Licensed And Drinking Establishment,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+508,Commercial / Multi Family Project,Building,3614 - Restaurant - Licensed And Drinking Establishment,Commercial,Non-Residential,New,New,New,Other
+509,Commercial / Multi Family Project,Building,3614 - Restaurant - Licensed And Drinking Establishment,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+510,Commercial / Multi Family Project,Building,3614 - Restaurant - Licensed And Drinking Establishment,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+511,Commercial / Multi Family Project,Building,3699 - Restaurant/Hotel Misc.,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+512,Commercial / Multi Family Project,Building,3699 - Restaurant/Hotel Misc.,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+513,Commercial / Multi Family Project,Building,3701 - Art Studio,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+514,Commercial / Multi Family Project,Building,3701 - Art Studio,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+515,Commercial / Multi Family Project,Building,3701 - Art Studio,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+516,Commercial / Multi Family Project,Building,3701 - Art Studio,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+517,Commercial / Multi Family Project,Building,3702 - Barber Shop,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+518,Commercial / Multi Family Project,Building,3702 - Barber Shop,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+519,Commercial / Multi Family Project,Building,3702 - Barber Shop,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+520,Commercial / Multi Family Project,Building,3702 - Barber Shop,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+521,Commercial / Multi Family Project,Building,3703 - Beauty Shop,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+522,Commercial / Multi Family Project,Building,3703 - Beauty Shop,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+523,Commercial / Multi Family Project,Building,3703 - Beauty Shop,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+524,Commercial / Multi Family Project,Building,3703 - Beauty Shop,Commercial,Non-Residential,New,New,New,Other
+525,Commercial / Multi Family Project,Building,3704 - Cemetery,Commercial,Non-Residential,New,New,New,Other
+526,Commercial / Multi Family Project,Building,3705 - Crematorium,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+527,Commercial / Multi Family Project,Building,3705 - Crematorium,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+528,Commercial / Multi Family Project,Building,3706 - Dressmaker/Tailor,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+529,Commercial / Multi Family Project,Building,3707 - Dry Cleaning Drop Off,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+530,Commercial / Multi Family Project,Building,3708 - Funeral Home,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+531,Commercial / Multi Family Project,Building,3708 - Funeral Home,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+532,Commercial / Multi Family Project,Building,3708 - Funeral Home,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+533,Commercial / Multi Family Project,Building,3708 - Funeral Home,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+534,Commercial / Multi Family Project,Building,3709 - Laundromat,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+535,Commercial / Multi Family Project,Building,3710 - Massage,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+536,Commercial / Multi Family Project,Building,3710 - Massage,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+537,Commercial / Multi Family Project,Building,3711 - Photo Studio,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+538,Commercial / Multi Family Project,Building,3713 - Tanning Salon,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+539,Commercial / Multi Family Project,Building,3714 - Dry Cleaning On Site,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+540,Commercial / Multi Family Project,Building,3714 - Dry Cleaning On Site,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+541,Commercial / Multi Family Project,Building,3715 - Upholstery,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+542,Commercial / Multi Family Project,Building,3799 - Personal Service. Misc.,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+543,Commercial / Multi Family Project,Building,3799 - Personal Service. Misc.,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+544,Commercial / Multi Family Project,Building,3799 - Personal Service. Misc.,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+545,Commercial / Multi Family Project,Building,3799 - Personal Service. Misc.,Commercial,Non-Residential,New,New,New,Other
+546,Commercial / Multi Family Project,Building,3799 - Personal Service. Misc.,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+547,Commercial / Multi Family Project,Building,3801 - Service Clubs,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+548,Commercial / Multi Family Project,Building,3802 - Fraternal Clubs,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+549,Commercial / Multi Family Project,Building,3805 - Ywca/Ymca,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+550,Commercial / Multi Family Project,Building,3899 - Community Service Misc.,Commercial,Non-Residential,Addition,Improvement,Existing,Other
+551,Commercial / Multi Family Project,Building,3899 - Community Service Misc.,Commercial,Non-Residential,Alteration,Improvement,Existing,Other
+552,Commercial / Multi Family Project,Building,3899 - Community Service Misc.,Commercial,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+553,Commercial / Multi Family Project,Building,3899 - Community Service Misc.,Commercial,Non-Residential,New,New,New,Other
+554,Commercial / Multi Family Project,Building,3899 - Community Service Misc.,Commercial,Non-Residential,Repair,Improvement,Existing,Other
+555,Commercial / Multi Family Project,Building,3899 - Community Service Misc.,Commercial,Non-Residential,Temporary,Unspecified,Unspecified,Other
+556,Commercial / Multi Family Project,Building,4002 - Vacant,General,Non-Residential,Addition,Improvement,Existing,Other
+557,Commercial / Multi Family Project,Building,4002 - Vacant,General,Non-Residential,Alteration,Improvement,Existing,Other
+558,Commercial / Multi Family Project,Building,4002 - Vacant,General,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+559,Commercial / Multi Family Project,Building,4002 - Vacant,General,Non-Residential,New,New,New,Other
+560,Commercial / Multi Family Project,Building,4002 - Vacant,General,Non-Residential,Repair,Improvement,Existing,Other
+561,Commercial / Multi Family Project,Building,4002 - Vacant,General,Non-Residential,Temporary,Unspecified,Unspecified,Other
+562,Commercial / Multi Family Project,Building,4002 - Vacant,General,Non-Residential,Unspecified,Unspecified,Unspecified,Other
+563,Commercial / Multi Family Project,Building,"5101 - College, Bible",Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+564,Commercial / Multi Family Project,Building,"5102 - College, Business",Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+565,Commercial / Multi Family Project,Building,"5103 - University, Mt Royal",Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+566,Commercial / Multi Family Project,Building,"5103 - University, Mt Royal",Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+567,Commercial / Multi Family Project,Building,"5103 - University, Mt Royal",Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+568,Commercial / Multi Family Project,Building,"5104 - College, Other",Institutional,Non-Residential,Addition,Improvement,Existing,Other
+569,Commercial / Multi Family Project,Building,"5104 - College, Other",Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+570,Commercial / Multi Family Project,Building,"5104 - College, Other",Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+571,Commercial / Multi Family Project,Building,"5104 - College, Other",Institutional,Non-Residential,New,New,New,Other
+572,Commercial / Multi Family Project,Building,5105 - Day-Care,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+573,Commercial / Multi Family Project,Building,5105 - Day-Care,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+574,Commercial / Multi Family Project,Building,5105 - Day-Care,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+575,Commercial / Multi Family Project,Building,5105 - Day-Care,Institutional,Non-Residential,New,New,New,Other
+576,Commercial / Multi Family Project,Building,5105 - Day-Care,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+577,Commercial / Multi Family Project,Building,5105 - Day-Care,Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+578,Commercial / Multi Family Project,Building,5106 - Kindergarten,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+579,Commercial / Multi Family Project,Building,5107 - Museum,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+580,Commercial / Multi Family Project,Building,5107 - Museum,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+581,Commercial / Multi Family Project,Building,5107 - Museum,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+582,Commercial / Multi Family Project,Building,5107 - Museum,Institutional,Non-Residential,New,New,New,Other
+583,Commercial / Multi Family Project,Building,5107 - Museum,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+584,Commercial / Multi Family Project,Building,5107 - Museum,Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+585,Commercial / Multi Family Project,Building,"5109 - School, Public",Institutional,Non-Residential,Addition,Improvement,Existing,Other
+586,Commercial / Multi Family Project,Building,"5109 - School, Public",Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+587,Commercial / Multi Family Project,Building,"5109 - School, Public",Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+588,Commercial / Multi Family Project,Building,"5109 - School, Public",Institutional,Non-Residential,New,New,New,Other
+589,Commercial / Multi Family Project,Building,"5109 - School, Public",Institutional,Non-Residential,Repair,Improvement,Existing,Other
+590,Commercial / Multi Family Project,Building,"5109 - School, Public",Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+591,Commercial / Multi Family Project,Building,"5111 - School, Separate",Institutional,Non-Residential,Addition,Improvement,Existing,Other
+592,Commercial / Multi Family Project,Building,"5111 - School, Separate",Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+593,Commercial / Multi Family Project,Building,"5111 - School, Separate",Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+594,Commercial / Multi Family Project,Building,"5111 - School, Separate",Institutional,Non-Residential,New,New,New,Other
+595,Commercial / Multi Family Project,Building,"5111 - School, Separate",Institutional,Non-Residential,Repair,Improvement,Existing,Other
+596,Commercial / Multi Family Project,Building,"5111 - School, Separate",Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+597,Commercial / Multi Family Project,Building,"5112 - School, Sait",Institutional,Non-Residential,Addition,Improvement,Existing,Other
+598,Commercial / Multi Family Project,Building,"5112 - School, Sait",Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+599,Commercial / Multi Family Project,Building,"5112 - School, Sait",Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+600,Commercial / Multi Family Project,Building,"5112 - School, Sait",Institutional,Non-Residential,New,New,New,Other
+601,Commercial / Multi Family Project,Building,"5112 - School, Sait",Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+602,Commercial / Multi Family Project,Building,"5113 - School, Vocational",Institutional,Non-Residential,Addition,Improvement,Existing,Other
+603,Commercial / Multi Family Project,Building,"5113 - School, Vocational",Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+604,Commercial / Multi Family Project,Building,"5114 - School, Other",Institutional,Non-Residential,Addition,Improvement,Existing,Other
+605,Commercial / Multi Family Project,Building,"5114 - School, Other",Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+606,Commercial / Multi Family Project,Building,"5114 - School, Other",Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+607,Commercial / Multi Family Project,Building,"5114 - School, Other",Institutional,Non-Residential,New,New,New,Other
+608,Commercial / Multi Family Project,Building,"5114 - School, Other",Institutional,Non-Residential,Repair,Improvement,Existing,Other
+609,Commercial / Multi Family Project,Building,"5114 - School, Other",Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+610,Commercial / Multi Family Project,Building,5115 - University Of Calgary,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+611,Commercial / Multi Family Project,Building,5115 - University Of Calgary,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+612,Commercial / Multi Family Project,Building,5115 - University Of Calgary,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+613,Commercial / Multi Family Project,Building,5115 - University Of Calgary,Institutional,Non-Residential,New,New,New,Other
+614,Commercial / Multi Family Project,Building,5115 - University Of Calgary,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+615,Commercial / Multi Family Project,Building,5115 - University Of Calgary,Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+616,Commercial / Multi Family Project,Building,5116 - Private School,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+617,Commercial / Multi Family Project,Building,5116 - Private School,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+618,Commercial / Multi Family Project,Building,5116 - Private School,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+619,Commercial / Multi Family Project,Building,5116 - Private School,Institutional,Non-Residential,New,New,New,Other
+620,Commercial / Multi Family Project,Building,5116 - Private School,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+621,Commercial / Multi Family Project,Building,5117 - Commercial School,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+622,Commercial / Multi Family Project,Building,5117 - Commercial School,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+623,Commercial / Multi Family Project,Building,5117 - Commercial School,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+624,Commercial / Multi Family Project,Building,5117 - Commercial School,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+625,Commercial / Multi Family Project,Building,5199 - Education Misc.,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+626,Commercial / Multi Family Project,Building,5199 - Education Misc.,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+627,Commercial / Multi Family Project,Building,5199 - Education Misc.,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+628,Commercial / Multi Family Project,Building,5199 - Education Misc.,Institutional,Non-Residential,New,New,New,Other
+629,Commercial / Multi Family Project,Building,5201 - Hospital,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+630,Commercial / Multi Family Project,Building,5201 - Hospital,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+631,Commercial / Multi Family Project,Building,5201 - Hospital,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+632,Commercial / Multi Family Project,Building,5201 - Hospital,Institutional,Non-Residential,New,New,New,Other
+633,Commercial / Multi Family Project,Building,5201 - Hospital,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+634,Commercial / Multi Family Project,Building,5201 - Hospital,Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+635,Commercial / Multi Family Project,Building,5202 - Clinic,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+636,Commercial / Multi Family Project,Building,5202 - Clinic,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+637,Commercial / Multi Family Project,Building,5202 - Clinic,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+638,Commercial / Multi Family Project,Building,5202 - Clinic,Institutional,Non-Residential,New,New,New,Other
+639,Commercial / Multi Family Project,Building,5202 - Clinic,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+640,Commercial / Multi Family Project,Building,5203 - Lab,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+641,Commercial / Multi Family Project,Building,5203 - Lab,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+642,Commercial / Multi Family Project,Building,5203 - Lab,Institutional,Non-Residential,New,New,New,Other
+643,Commercial / Multi Family Project,Building,5299 - Medical Misc.,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+644,Commercial / Multi Family Project,Building,5299 - Medical Misc.,Institutional,Non-Residential,Air Conditioning,Improvement,Existing,Other
+645,Commercial / Multi Family Project,Building,5299 - Medical Misc.,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+646,Commercial / Multi Family Project,Building,5299 - Medical Misc.,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+647,Commercial / Multi Family Project,Building,5299 - Medical Misc.,Institutional,Non-Residential,New,New,New,Other
+648,Commercial / Multi Family Project,Building,5299 - Medical Misc.,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+649,Commercial / Multi Family Project,Building,5299 - Medical Misc.,Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+650,Commercial / Multi Family Project,Building,5301 - Child Care Facility,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+651,Commercial / Multi Family Project,Building,5301 - Child Care Facility,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+652,Commercial / Multi Family Project,Building,5301 - Child Care Facility,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+653,Commercial / Multi Family Project,Building,5301 - Child Care Facility,Institutional,Non-Residential,New,New,New,Other
+654,Commercial / Multi Family Project,Building,5301 - Child Care Facility,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+655,Commercial / Multi Family Project,Building,5301 - Child Care Facility,Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+656,Commercial / Multi Family Project,Building,5302 - Senior Citizen Homes,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+657,Commercial / Multi Family Project,Building,5302 - Senior Citizen Homes,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+658,Commercial / Multi Family Project,Building,5302 - Senior Citizen Homes,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+659,Commercial / Multi Family Project,Building,5302 - Senior Citizen Homes,Institutional,Non-Residential,New,New,New,Other
+660,Commercial / Multi Family Project,Building,5302 - Senior Citizen Homes,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+661,Commercial / Multi Family Project,Building,5303 - Special Care Facility,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+662,Commercial / Multi Family Project,Building,5303 - Special Care Facility,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+663,Commercial / Multi Family Project,Building,5303 - Special Care Facility,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+664,Commercial / Multi Family Project,Building,5303 - Special Care Facility,Institutional,Non-Residential,New,New,New,Other
+665,Commercial / Multi Family Project,Building,5303 - Special Care Facility,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+666,Commercial / Multi Family Project,Building,5303 - Special Care Facility,Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+667,Commercial / Multi Family Project,Building,5399 - Welfare Misc.,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+668,Commercial / Multi Family Project,Building,5401 - Church,Institutional,Non-Residential,Addition,Improvement,Existing,Other
+669,Commercial / Multi Family Project,Building,5401 - Church,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+670,Commercial / Multi Family Project,Building,5401 - Church,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+671,Commercial / Multi Family Project,Building,5401 - Church,Institutional,Non-Residential,New,New,New,Other
+672,Commercial / Multi Family Project,Building,5401 - Church,Institutional,Non-Residential,Repair,Improvement,Existing,Other
+673,Commercial / Multi Family Project,Building,5401 - Church,Institutional,Non-Residential,Temporary,Unspecified,Unspecified,Other
+674,Commercial / Multi Family Project,Building,5402 - Rectory/Residence,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+675,Commercial / Multi Family Project,Building,5499 - Religious Misc.,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+676,Commercial / Multi Family Project,Building,5499 - Religious Misc.,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+677,Commercial / Multi Family Project,Building,5522 - Institutional,Institutional,Non-Residential,Alteration,Improvement,Existing,Other
+678,Commercial / Multi Family Project,Building,5522 - Institutional,Institutional,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+679,Commercial / Multi Family Project,Building,5522 - Institutional,Institutional,Non-Residential,New,New,New,Other
+680,Commercial / Multi Family Project,Building,6101 - Administration,Government,Non-Residential,Addition,Improvement,Existing,Other
+681,Commercial / Multi Family Project,Building,6101 - Administration,Government,Non-Residential,Alteration,Improvement,Existing,Other
+682,Commercial / Multi Family Project,Building,6101 - Administration,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+683,Commercial / Multi Family Project,Building,6102 - Canada Post,Government,Non-Residential,Alteration,Improvement,Existing,Other
+684,Commercial / Multi Family Project,Building,6103 - Court,Government,Non-Residential,Alteration,Improvement,Existing,Other
+685,Commercial / Multi Family Project,Building,6103 - Court,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+686,Commercial / Multi Family Project,Building,6103 - Court,Government,Non-Residential,New,New,New,Other
+687,Commercial / Multi Family Project,Building,6103 - Court,Government,Non-Residential,Repair,Improvement,Existing,Other
+688,Commercial / Multi Family Project,Building,6104 - National Defence,Government,Non-Residential,Repair,Improvement,Existing,Other
+689,Commercial / Multi Family Project,Building,6105 - Public Works,Government,Non-Residential,Alteration,Improvement,Existing,Other
+690,Commercial / Multi Family Project,Building,6105 - Public Works,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+691,Commercial / Multi Family Project,Building,6105 - Public Works,Government,Non-Residential,New,New,New,Other
+692,Commercial / Multi Family Project,Building,6105 - Public Works,Government,Non-Residential,Temporary,Unspecified,Unspecified,Other
+693,Commercial / Multi Family Project,Building,6199 - Federal/Commercial Misc.,Government,Non-Residential,Alteration,Improvement,Existing,Other
+694,Commercial / Multi Family Project,Building,6199 - Federal/Commercial Misc.,Government,Non-Residential,New,New,New,Other
+695,Commercial / Multi Family Project,Building,6199 - Federal/Commercial Misc.,Government,Non-Residential,Repair,Improvement,Existing,Other
+696,Commercial / Multi Family Project,Building,6202 - Court,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+697,Commercial / Multi Family Project,Building,6203 - Prison,Government,Non-Residential,Addition,Improvement,Existing,Other
+698,Commercial / Multi Family Project,Building,6203 - Prison,Government,Non-Residential,Alteration,Improvement,Existing,Other
+699,Commercial / Multi Family Project,Building,6203 - Prison,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+700,Commercial / Multi Family Project,Building,6204 - Public Works,Government,Non-Residential,Alteration,Improvement,Existing,Other
+701,Commercial / Multi Family Project,Building,6204 - Public Works,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+702,Commercial / Multi Family Project,Building,6204 - Public Works,Government,Non-Residential,New,New,New,Other
+703,Commercial / Multi Family Project,Building,6298 - Provincial/Residential Misc.,Government,Non-Residential,Alteration,Improvement,Existing,Other
+704,Commercial / Multi Family Project,Building,6299 - Provincial/Commercial Misc.,Government,Non-Residential,Alteration,Improvement,Existing,Other
+705,Commercial / Multi Family Project,Building,6299 - Provincial/Commercial Misc.,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+706,Commercial / Multi Family Project,Building,6299 - Provincial/Commercial Misc.,Government,Non-Residential,New,New,New,Other
+707,Commercial / Multi Family Project,Building,6301 - Administration,Government,Non-Residential,Alteration,Improvement,Existing,Other
+708,Commercial / Multi Family Project,Building,6301 - Administration,Government,Non-Residential,Temporary,Unspecified,Unspecified,Other
+709,Commercial / Multi Family Project,Building,6303 - Electric System,Government,Non-Residential,Alteration,Improvement,Existing,Other
+710,Commercial / Multi Family Project,Building,6303 - Electric System,Government,Non-Residential,New,New,New,Other
+711,Commercial / Multi Family Project,Building,6305 - Fire,Government,Non-Residential,Addition,Improvement,Existing,Other
+712,Commercial / Multi Family Project,Building,6305 - Fire,Government,Non-Residential,Alteration,Improvement,Existing,Other
+713,Commercial / Multi Family Project,Building,6305 - Fire,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+714,Commercial / Multi Family Project,Building,6305 - Fire,Government,Non-Residential,New,New,New,Other
+715,Commercial / Multi Family Project,Building,6305 - Fire,Government,Non-Residential,Temporary,Unspecified,Unspecified,Other
+716,Commercial / Multi Family Project,Building,6306 - Parks,Government,Non-Residential,Addition,Improvement,Existing,Other
+717,Commercial / Multi Family Project,Building,6306 - Parks,Government,Non-Residential,Alteration,Improvement,Existing,Other
+718,Commercial / Multi Family Project,Building,6306 - Parks,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+719,Commercial / Multi Family Project,Building,6306 - Parks,Government,Non-Residential,New,New,New,Other
+720,Commercial / Multi Family Project,Building,6306 - Parks,Government,Non-Residential,Repair,Improvement,Existing,Other
+721,Commercial / Multi Family Project,Building,6306 - Parks,Government,Non-Residential,Temporary,Unspecified,Unspecified,Other
+722,Commercial / Multi Family Project,Building,6307 - Police,Government,Non-Residential,Alteration,Improvement,Existing,Other
+723,Commercial / Multi Family Project,Building,6307 - Police,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+724,Commercial / Multi Family Project,Building,6307 - Police,Government,Non-Residential,New,New,New,Other
+725,Commercial / Multi Family Project,Building,6308 - Transportation,Government,Non-Residential,Addition,Improvement,Existing,Other
+726,Commercial / Multi Family Project,Building,6308 - Transportation,Government,Non-Residential,Alteration,Improvement,Existing,Other
+727,Commercial / Multi Family Project,Building,6308 - Transportation,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+728,Commercial / Multi Family Project,Building,6308 - Transportation,Government,Non-Residential,New,New,New,Other
+729,Commercial / Multi Family Project,Building,6398 - Municipal/Residential Misc.,Government,Non-Residential,Alteration,Improvement,Existing,Other
+730,Commercial / Multi Family Project,Building,6398 - Municipal/Residential Misc.,Government,Non-Residential,New,New,New,Other
+731,Commercial / Multi Family Project,Building,6398 - Municipal/Residential Misc.,Government,Non-Residential,Repair,Improvement,Existing,Other
+732,Commercial / Multi Family Project,Building,6399 - Municipal/Commercial Misc.,Government,Non-Residential,Addition,Improvement,Existing,Other
+733,Commercial / Multi Family Project,Building,6399 - Municipal/Commercial Misc.,Government,Non-Residential,Alteration,Improvement,Existing,Other
+734,Commercial / Multi Family Project,Building,6399 - Municipal/Commercial Misc.,Government,Non-Residential,Fire/ Security Alarm,Unspecified,Unspecified,Other
+735,Commercial / Multi Family Project,Building,6399 - Municipal/Commercial Misc.,Government,Non-Residential,New,New,New,Other
+736,Commercial / Multi Family Project,Building,6399 - Municipal/Commercial Misc.,Government,Non-Residential,Repair,Improvement,Existing,Other
+737,Commercial / Multi Family Project,Building,6399 - Municipal/Commercial Misc.,Government,Non-Residential,Temporary,Unspecified,Unspecified,Other
+738,Commercial / Multi Family Project,Building,6401 - Administration,Government,Non-Residential,New,New,New,Other
+739,Commercial / Multi Family Project,Building,6499 - Foreign/Commercial Misc.,Government,Non-Residential,Alteration,Improvement,Existing,Other
+740,Commercial / Multi Family Project,Building,7001 - Public Retaining Wall,Retaining Wall,Non-Residential,Alteration,Improvement,Existing,Other
+741,Commercial / Multi Family Project,Building,7001 - Public Retaining Wall,Retaining Wall,Non-Residential,New,New,New,Other
+742,Commercial / Multi Family Project,Building,7002 - Private Retaining Wall,Retaining Wall,Non-Residential,Alteration,Improvement,Existing,Other
+743,Commercial / Multi Family Project,Building,7002 - Private Retaining Wall,Retaining Wall,Non-Residential,New,New,New,Other
+744,Commercial / Multi Family Project,Building,7002 - Private Retaining Wall,Retaining Wall,Non-Residential,Repair,Improvement,Existing,Other
+745,Commercial / Multi Family Project,Building,7003 - Public / Private Retaining Wall,Retaining Wall,Non-Residential,Alteration,Improvement,Existing,Other
+746,Commercial / Multi Family Project,Building,7003 - Public / Private Retaining Wall,Retaining Wall,Non-Residential,Temporary,Unspecified,Unspecified,Other
+747,Commercial / Multi Family Project,Building,7103 - Special Function - Class 1,Special Function Ten,Non-Residential,Alteration,Improvement,Existing,Other
+748,Commercial / Multi Family Project,Building,7103 - Special Function - Class 1,Special Function Ten,Non-Residential,New,New,New,Other
+749,Commercial / Multi Family Project,Building,7103 - Special Function - Class 1,Special Function Ten,Non-Residential,Temporary,Unspecified,Unspecified,Other
+750,Commercial / Multi Family Project,Building,7104 - Special Function - Class 2,Special Function Ten,Non-Residential,Alteration,Improvement,Existing,Other
+751,Commercial / Multi Family Project,Building,7104 - Special Function - Class 2,Special Function Ten,Non-Residential,New,New,New,Other
+752,Commercial / Multi Family Project,Building,7104 - Special Function - Class 2,Special Function Ten,Non-Residential,Temporary,Unspecified,Unspecified,Other
+753,Commercial / Multi Family Project,Building,9999  Online,Unspecified,Unspecified,Addition,Improvement,Existing,Other
+754,Commercial / Multi Family Project,Building,9999  Online,Unspecified,Unspecified,Alteration,Improvement,Existing,Other
+755,Commercial / Multi Family Project,Building,9999  Online,Unspecified,Unspecified,Fire/ Security Alarm,Unspecified,Unspecified,Other
+756,Commercial / Multi Family Project,Building,9999  Online,Unspecified,Unspecified,New,New,New,Other
+757,Commercial / Multi Family Project,Building,9999  Online,Unspecified,Unspecified,Repair,Improvement,Existing,Other
+758,Commercial / Multi Family Project,Building,9999  Online,Unspecified,Unspecified,Temporary,Unspecified,Unspecified,Other
+759,Commercial / Multi Family Project,Building,9999 - Unspecified,Unspecified,Unspecified,Alteration,Improvement,Existing,Other
+760,Commercial / Multi Family Project,Building,9999 - Unspecified,Unspecified,Unspecified,Unspecified,Unspecified,Unspecified,Other
+761,Demolition,Demolition,1101 - Improvements (Single Family),Single Family,Residential,Demolition,Demolition,Existing,Single detached
+762,Demolition,Demolition,1105 - Retaining Wall,Single Family,Residential,Demolition,Demolition,Existing,Single detached
+763,Demolition,Demolition,1106 - House,Single Family,Residential,Demolition,Demolition,Existing,Single detached
+764,Demolition,Demolition,1107 - Semi-Detached (1 Unit),Single Family,Residential,Demolition,Demolition,Existing,Single detached
+765,Demolition,Demolition,1109 -  Mobile Home,Single Family,Residential,Demolition,Demolition,Existing,Single detached
+766,Demolition,Demolition,1113 - Detached Garage Dwelling Unit,Single Family,Residential,Demolition,Demolition,Existing,Single detached
+767,Demolition,Demolition,1199 -  Accessory Building,Single Family,Residential,Demolition,Demolition,Existing,Single detached
+768,Demolition,Demolition,1301 - Detached Garage,Garage,Residential,Demolition,Demolition,Existing,Other
+769,Demolition,Demolition,1407 - Semi-Detached (1- Unit),Two Family,Residential,Demolition,Demolition,Existing,Semi-detached / duplex
+770,Demolition,Demolition,1408 - Semi-Detached (2-Unit),Two Family,Residential,Demolition,Demolition,Existing,Semi-detached / duplex
+771,Demolition,Demolition,1506 - Apartment,Apartment,Residential,Demolition,Demolition,Existing,Apartment / condo
+772,Demolition,Demolition,1506 - Apt Apartment,Apartment,Residential,Demolition,Demolition,Existing,Apartment / condo
+773,Demolition,Demolition,1507 - Apt Triplex,Apartment,Residential,Demolition,Demolition,Existing,Apartment / condo
+774,Demolition,Demolition,1508 - Apt Fourplex,Apartment,Residential,Demolition,Demolition,Existing,Apartment / condo
+775,Demolition,Demolition,1508 - Fourplex,Apartment,Residential,Demolition,Demolition,Existing,Apartment / condo
+776,Demolition,Demolition,1599 - Apt Accessory Building,Apartment,Residential,Demolition,Demolition,Existing,Apartment / condo
+777,Demolition,Demolition,1606 - Townhouse,Townhouse,Residential,Demolition,Demolition,Existing,Townhouse / rowhouse
+778,Demolition,Demolition,1799 - Rhs Accessory Building,Unspecified,Residential,Demolition,Demolition,Existing,Other
+779,Demolition,Demolition,2108 - Cement Prod,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+780,Demolition,Demolition,2123 - Workshop,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+781,Demolition,Demolition,2125 - Food Products,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+782,Demolition,Demolition,2199 - Indust/Manufacture Misc.,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+783,Demolition,Demolition,2302 - Auto Rental,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+784,Demolition,Demolition,2306 - Parking Garage,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+785,Demolition,Demolition,2381 - Gas Regulating Station,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+786,Demolition,Demolition,2382 - Water Pumping Station,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+787,Demolition,Demolition,2399 - Indust/Utility Misc.,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+788,Demolition,Demolition,2409 - Electric Substation,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+789,Demolition,Demolition,2497 - Engineer/Utility Misc.,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+790,Demolition,Demolition,2499 - Engineer/Utility Misc.,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+791,Demolition,Demolition,2501 - Animal Husbandry,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+792,Demolition,Demolition,2504 - Greenhouse/Nursery,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+793,Demolition,Demolition,2599 - Indust/Agriculture/Forestry Misc.,Industrial,Non-Residential,Demolition,Demolition,Existing,Other
+794,Demolition,Demolition,3105 - Repair Shop,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+795,Demolition,Demolition,3106 - Retail Shop,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+796,Demolition,Demolition,3199 - Trade/Retail/Wholesale Misc.,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+797,Demolition,Demolition,3203 - Warehouse,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+798,Demolition,Demolition,3204 - Warehouse/Office,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+799,Demolition,Demolition,3205 - Storage Hazardous Material,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+800,Demolition,Demolition,3299 - Storage/Warehouse Misc.,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+801,Demolition,Demolition,3301 - Car Wash,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+802,Demolition,Demolition,3302 - Dealership,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+803,Demolition,Demolition,3303 - Gas Bar,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+804,Demolition,Demolition,3304 - Repair Garage,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+805,Demolition,Demolition,3305 - Service Station,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+806,Demolition,Demolition,3399 - Motor-Vehicle Misc.,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+807,Demolition,Demolition,3401 - Bank,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+808,Demolition,Demolition,3402 - Office,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+809,Demolition,Demolition,3506 - Clubhouse,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+810,Demolition,Demolition,3507 - Community Centre,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+811,Demolition,Demolition,3510 - Recreation Facility,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+812,Demolition,Demolition,3599 - Recreation Misc.,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+813,Demolition,Demolition,3607 - Hotel/Motel,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+814,Demolition,Demolition,3608 - Restaurant,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+815,Demolition,Demolition,3611 - Restaurant/Drinking Establishment,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+816,Demolition,Demolition,3613 - Restaurant - Licensed,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+817,Demolition,Demolition,3701 - Art Studio,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+818,Demolition,Demolition,3799 - Personal Service. Misc.,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+819,Demolition,Demolition,3805 - Ywca/Ymca,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+820,Demolition,Demolition,3899 - Community Service Misc.,Commercial,Non-Residential,Demolition,Demolition,Existing,Other
+821,Demolition,Demolition,4002 - Vacant,General,Non-Residential,Demolition,Demolition,Existing,Other
+822,Demolition,Demolition,5105 - Day-Care,Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+823,Demolition,Demolition,5107 - Museum,Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+824,Demolition,Demolition,"5109 - School, Public",Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+825,Demolition,Demolition,"5112 - School, Sait",Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+826,Demolition,Demolition,5117 - Commercial School,Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+827,Demolition,Demolition,5201 - Hospital,Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+828,Demolition,Demolition,5299 - Medical Misc.,Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+829,Demolition,Demolition,5301 - Child Care Facility,Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+830,Demolition,Demolition,5302 - Senior Citizen Homes,Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+831,Demolition,Demolition,5303 - Special Care Facility,Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+832,Demolition,Demolition,5401 - Church,Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+833,Demolition,Demolition,5522 - Institutional,Institutional,Non-Residential,Demolition,Demolition,Existing,Other
+834,Demolition,Demolition,6104 - National Defence,Government,Non-Residential,Demolition,Demolition,Existing,Other
+835,Demolition,Demolition,6105 - Public Works,Government,Non-Residential,Demolition,Demolition,Existing,Other
+836,Demolition,Demolition,6398 - Municipal/Residential Misc.,Government,Non-Residential,Demolition,Demolition,Existing,Other
+837,Demolition,Demolition,6399 - Municipal/Commercial Misc.,Government,Non-Residential,Demolition,Demolition,Existing,Other
+838,Demolition,Demolition,9999 - Unspecified,Unspecified,Unspecified,Demolition,Demolition,Existing,Other
+839,Environmental Restoration Permit,Building,1101 - Improvements (Single Family),Single Family,Residential,Repair,Improvement,Existing,Single detached
+840,Environmental Restoration Permit,Building,1106 - House,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+841,Environmental Restoration Permit,Building,1106 - House,Single Family,Residential,Repair,Improvement,Existing,Single detached
+842,Environmental Restoration Permit,Building,,Unspecified,Non-Residential,Alteration,Improvement,Existing,Other
+843,Residential Improvement Project,Building,.1101 - Improvements (Single Family),Unspecified,Residential,Alteration,Improvement,Existing,Other
+844,Residential Improvement Project,Building,1101 - Basement Development,Single Family,Residential,Addition,Improvement,Existing,Single detached
+845,Residential Improvement Project,Building,1101 - Basement Development,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+846,Residential Improvement Project,Building,1101 - Basement Development,Single Family,Residential,New,New,New,Single detached
+847,Residential Improvement Project,Building,1101 - Basement Development,Single Family,Residential,Repair,Improvement,Existing,Single detached
+848,Residential Improvement Project,Building,1101 - Improvement,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+849,Residential Improvement Project,Building,1101 - Improvements (Single Family),Single Family,Residential,Addition,Improvement,Existing,Single detached
+850,Residential Improvement Project,Building,1101 - Improvements (Single Family),Single Family,Residential,Alteration,Improvement,Existing,Single detached
+851,Residential Improvement Project,Building,1101 - Improvements (Single Family),Single Family,Residential,New,New,New,Single detached
+852,Residential Improvement Project,Building,1101 - Improvements (Single Family),Single Family,Residential,Repair,Improvement,Existing,Single detached
+853,Residential Improvement Project,Building,1102 - Carport,Single Family,Residential,Addition,Improvement,Existing,Single detached
+854,Residential Improvement Project,Building,1102 - Carport,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+855,Residential Improvement Project,Building,1102 - Carport,Single Family,Residential,New,New,New,Single detached
+856,Residential Improvement Project,Building,1102 - Conversion,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+857,Residential Improvement Project,Building,1103 - Fireplace,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+858,Residential Improvement Project,Building,1103 - Solid Fuel Fireplace,Single Family,Residential,Addition,Improvement,Existing,Single detached
+859,Residential Improvement Project,Building,1103 - Solid Fuel Fireplace,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+860,Residential Improvement Project,Building,1103 - Solid Fuel Fireplace,Single Family,Residential,New,New,New,Single detached
+861,Residential Improvement Project,Building,1103 - Solid Fuel Fireplace,Single Family,Residential,Repair,Improvement,Existing,Single detached
+862,Residential Improvement Project,Building,1104 - Deck,Single Family,Residential,Addition,Improvement,Existing,Single detached
+863,Residential Improvement Project,Building,1104 - Deck,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+864,Residential Improvement Project,Building,1104 - Deck,Single Family,Residential,New,New,New,Single detached
+865,Residential Improvement Project,Building,1104 - Deck,Single Family,Residential,Repair,Improvement,Existing,Single detached
+866,Residential Improvement Project,Building,1105 - Retaining Wall,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+867,Residential Improvement Project,Building,1105 - Retaining Wall,Single Family,Residential,New,New,New,Single detached
+868,Residential Improvement Project,Building,1105 - Retaining Wall,Single Family,Residential,Repair,Improvement,Existing,Single detached
+869,Residential Improvement Project,Building,1106 - Addition,Single Family,Residential,Addition,Improvement,Existing,Single detached
+870,Residential Improvement Project,Building,1106 - Addition,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+871,Residential Improvement Project,Building,1106 - Addition,Single Family,Residential,New,New,New,Single detached
+872,Residential Improvement Project,Building,1106 - Addition,Single Family,Residential,Repair,Improvement,Existing,Single detached
+873,Residential Improvement Project,Building,1106 - House,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+874,Residential Improvement Project,Building,1106 - House,Single Family,Residential,Repair,Improvement,Existing,Single detached
+875,Residential Improvement Project,Building,1107 - Semi-Detached (1 Unit),Single Family,Residential,Alteration,Improvement,Existing,Single detached
+876,Residential Improvement Project,Building,1107 - Semi-Detached (1 Unit),Single Family,Residential,Repair,Improvement,Existing,Single detached
+877,Residential Improvement Project,Building,1109 -  Mobile Home,Single Family,Residential,Addition,Improvement,Existing,Single detached
+878,Residential Improvement Project,Building,1109 -  Mobile Home,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+879,Residential Improvement Project,Building,1109 -  Mobile Home,Single Family,Residential,New,New,New,Single detached
+880,Residential Improvement Project,Building,1110 - Below Grade Suite,Secondary Suites,Residential,Addition,Improvement,Existing,Secondary suite
+881,Residential Improvement Project,Building,1110 - Below Grade Suite,Secondary Suites,Residential,Alteration,Improvement,Existing,Secondary suite
+882,Residential Improvement Project,Building,1110 - Below Grade Suite,Secondary Suites,Residential,New,New,New,Secondary suite
+883,Residential Improvement Project,Building,1110 - Below Grade Suite,Secondary Suites,Residential,Repair,Improvement,Existing,Secondary suite
+884,Residential Improvement Project,Building,1111 - Attached At Grade,Additional Dwelling,Residential,New,New,New,Backyard suite
+885,Residential Improvement Project,Building,1111 - Attached At Grade Suite,Additional Dwelling,Residential,Addition,Improvement,Existing,Backyard suite
+886,Residential Improvement Project,Building,1111 - Attached At Grade Suite,Additional Dwelling,Residential,Alteration,Improvement,Existing,Backyard suite
+887,Residential Improvement Project,Building,1111 - Attached At Grade Suite,Additional Dwelling,Residential,New,New,New,Backyard suite
+888,Residential Improvement Project,Building,1112 - Attached Above,Secondary Suites,Residential,Alteration,Improvement,Existing,Secondary suite
+889,Residential Improvement Project,Building,1112 - Attached Above,Secondary Suites,Residential,New,New,New,Secondary suite
+890,Residential Improvement Project,Building,1112 - Attached Above Grade Suite,Secondary Suites,Residential,Addition,Improvement,Existing,Secondary suite
+891,Residential Improvement Project,Building,1112 - Attached Above Grade Suite,Secondary Suites,Residential,Alteration,Improvement,Existing,Secondary suite
+892,Residential Improvement Project,Building,1112 - Attached Above Grade Suite,Secondary Suites,Residential,New,New,New,Secondary suite
+893,Residential Improvement Project,Building,1113 - Detached Garage Dwelling Unit,Additional Dwelling,Residential,Addition,Improvement,Existing,Backyard suite
+894,Residential Improvement Project,Building,1113 - Detached Garage Dwelling Unit,Additional Dwelling,Residential,Alteration,Improvement,Existing,Backyard suite
+895,Residential Improvement Project,Building,1113 - Detached Garage Dwelling Unit,Additional Dwelling,Residential,New,New,New,Backyard suite
+896,Residential Improvement Project,Building,1113 - Detached Garage Dwelling Unit,Additional Dwelling,Residential,Repair,Improvement,Existing,Backyard suite
+897,Residential Improvement Project,Building,1114 - Detached Garden Suite,Additional Dwelling,Residential,Alteration,Improvement,Existing,Backyard suite
+898,Residential Improvement Project,Building,1114 - Detached Garden Suite,Additional Dwelling,Residential,New,New,New,Backyard suite
+899,Residential Improvement Project,Building,1115,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+900,Residential Improvement Project,Building,1115 - Hot Tub,Single Family,Residential,Addition,Improvement,Existing,Single detached
+901,Residential Improvement Project,Building,1115 - Hot Tub,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+902,Residential Improvement Project,Building,1115 - Hot Tub,Single Family,Residential,New,New,New,Single detached
+903,Residential Improvement Project,Building,1116 - Repair After Fire,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+904,Residential Improvement Project,Building,1116 - Repair After Fire,Single Family,Residential,Repair,Improvement,Existing,Single detached
+905,Residential Improvement Project,Building,1199 -  Accessory Building,Single Family,Residential,Addition,Improvement,Existing,Single detached
+906,Residential Improvement Project,Building,1199 -  Accessory Building,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+907,Residential Improvement Project,Building,1199 -  Accessory Building,Single Family,Residential,New,New,New,Single detached
+908,Residential Improvement Project,Building,1199 -  Accessory Building,Single Family,Residential,Repair,Improvement,Existing,Single detached
+909,Residential Improvement Project,Building,1199 - Accessory Building,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+910,Residential Improvement Project,Building,1199 - Accessory Building,Single Family,Residential,New,New,New,Single detached
+911,Residential Improvement Project,Building,1199 - Accessory Residential Building,Single Family,Residential,Alteration,Improvement,Existing,Single detached
+912,Residential Improvement Project,Building,1201 - Private Swimming Pool,Swimming Pool,Residential,Alteration,Improvement,Existing,Other
+913,Residential Improvement Project,Building,1201 - Private Swimming Pool,Swimming Pool,Residential,New,New,New,Other
+914,Residential Improvement Project,Building,1301 - Basement Development,Garage,Residential,Alteration,Improvement,Existing,Other
+915,Residential Improvement Project,Building,1301 - Basement Development,Garage,Residential,New,New,New,Other
+916,Residential Improvement Project,Building,1301 - Detached Garage,Garage,Residential,Addition,Improvement,Existing,Other
+917,Residential Improvement Project,Building,1301 - Detached Garage,Garage,Residential,Alteration,Improvement,Existing,Other
+918,Residential Improvement Project,Building,1301 - Detached Garage,Garage,Residential,New,New,New,Other
+919,Residential Improvement Project,Building,1301 - Detached Garage,Garage,Residential,Repair,Improvement,Existing,Other
+920,Residential Improvement Project,Building,1301 - Private Detached Garage,Garage,Residential,Addition,Improvement,Existing,Other
+921,Residential Improvement Project,Building,1301 - Private Detached Garage,Garage,Residential,Alteration,Improvement,Existing,Other
+922,Residential Improvement Project,Building,1301 - Private Detached Garage,Garage,Residential,New,New,New,Other
+923,Residential Improvement Project,Building,1301 - Private Detached Garage,Garage,Residential,Repair,Improvement,Existing,Other
+924,Residential Improvement Project,Building,1301 - Private Detached Garage,Garage,Residential,Unspecified,Unspecified,Unspecified,Other
+925,Residential Improvement Project,Building,1302 - Carport,Garage,Residential,Addition,Improvement,Existing,Other
+926,Residential Improvement Project,Building,1302 - Carport,Garage,Residential,Alteration,Improvement,Existing,Other
+927,Residential Improvement Project,Building,1302 - Carport,Garage,Residential,New,New,New,Other
+928,Residential Improvement Project,Building,1302 - Private Carport,Garage,Residential,Alteration,Improvement,Existing,Other
+929,Residential Improvement Project,Building,1302 - Private Carport,Garage,Residential,New,New,New,Other
+930,Residential Improvement Project,Building,1303 - Solid Fuel Fireplace,Garage,Residential,Alteration,Improvement,Existing,Other
+931,Residential Improvement Project,Building,1303 - Solid Fuel Fireplace,Garage,Residential,New,New,New,Other
+932,Residential Improvement Project,Building,1304 - Deck,Garage,Residential,Alteration,Improvement,Existing,Other
+933,Residential Improvement Project,Building,1304 - Deck,Garage,Residential,New,New,New,Other
+934,Residential Improvement Project,Building,1306 - Addition,Garage,Residential,Alteration,Improvement,Existing,Other
+935,Residential Improvement Project,Building,1306 - Addition,Garage,Residential,New,New,New,Other
+936,Residential Improvement Project,Building,1401 - Basement Development,Two Family,Residential,Addition,Improvement,Existing,Semi-detached / duplex
+937,Residential Improvement Project,Building,1401 - Basement Development,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+938,Residential Improvement Project,Building,1401 - Basement Development,Two Family,Residential,New,New,New,Semi-detached / duplex
+939,Residential Improvement Project,Building,1401 - Improvements (Two Family),Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+940,Residential Improvement Project,Building,1401 - Improvements (Two Family),Two Family,Residential,New,New,New,Semi-detached / duplex
+941,Residential Improvement Project,Building,1401 - Improvements (Two Family),Two Family,Residential,Repair,Improvement,Existing,Semi-detached / duplex
+942,Residential Improvement Project,Building,1402 - Carport,Two Family,Residential,Addition,Improvement,Existing,Semi-detached / duplex
+943,Residential Improvement Project,Building,1402 - Carport,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+944,Residential Improvement Project,Building,1402 - Carport,Two Family,Residential,New,New,New,Semi-detached / duplex
+945,Residential Improvement Project,Building,1403 - Fireplace,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+946,Residential Improvement Project,Building,1403 - Solid Fuel Fireplace,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+947,Residential Improvement Project,Building,1404 - Deck,Two Family,Residential,Addition,Improvement,Existing,Semi-detached / duplex
+948,Residential Improvement Project,Building,1404 - Deck,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+949,Residential Improvement Project,Building,1404 - Deck,Two Family,Residential,New,New,New,Semi-detached / duplex
+950,Residential Improvement Project,Building,1405 - Retaining Wall,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+951,Residential Improvement Project,Building,1406 - Addition,Two Family,Residential,Addition,Improvement,Existing,Semi-detached / duplex
+952,Residential Improvement Project,Building,1406 - Addition,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+953,Residential Improvement Project,Building,1407 - Semi-Detached (1- Unit),Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+954,Residential Improvement Project,Building,1499 - Accessory Building,Two Family,Residential,Alteration,Improvement,Existing,Semi-detached / duplex
+955,Residential Improvement Project,Building,1499 - Accessory Building,Two Family,Residential,New,New,New,Semi-detached / duplex
+956,Residential Improvement Project,Building,1499 - Accessory Building,Two Family,Residential,Repair,Improvement,Existing,Semi-detached / duplex
+957,Residential Improvement Project,Building,1501 - Basement Development,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+958,Residential Improvement Project,Building,1501 - Improvements (Townhouse),Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+959,Residential Improvement Project,Building,1501 - Improvements (Townhouse),Apartment,Residential,Repair,Improvement,Existing,Apartment / condo
+960,Residential Improvement Project,Building,1503 - Firepalce,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+961,Residential Improvement Project,Building,1504 - Deck,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+962,Residential Improvement Project,Building,1504 - Deck,Apartment,Residential,Repair,Improvement,Existing,Apartment / condo
+963,Residential Improvement Project,Building,1505 - Retaining Wall,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+964,Residential Improvement Project,Building,1506 - Apartment,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+965,Residential Improvement Project,Building,1599 - Accessory Building,Apartment,Residential,Alteration,Improvement,Existing,Apartment / condo
+966,Residential Improvement Project,Building,1599 - Accessory Building,Apartment,Residential,New,New,New,Apartment / condo
+967,Residential Improvement Project,Building,1599 - Accessory Building,Apartment,Residential,Repair,Improvement,Existing,Apartment / condo
+968,Residential Improvement Project,Building,1601 - Basement Development,Townhouse,Residential,Addition,Improvement,Existing,Townhouse / rowhouse
+969,Residential Improvement Project,Building,1601 - Basement Development,Townhouse,Residential,Alteration,Improvement,Existing,Townhouse / rowhouse
+970,Residential Improvement Project,Building,1601 - Basement Development,Townhouse,Residential,New,New,New,Townhouse / rowhouse
+971,Residential Improvement Project,Building,1601 - Improvements (Apartment),Townhouse,Residential,Alteration,Improvement,Existing,Townhouse / rowhouse
+972,Residential Improvement Project,Building,1602 - Carport,Townhouse,Residential,New,New,New,Townhouse / rowhouse
+973,Residential Improvement Project,Building,1603 - Solid Fuel Fireplace,Townhouse,Residential,Alteration,Improvement,Existing,Townhouse / rowhouse
+974,Residential Improvement Project,Building,1604 - Deck,Townhouse,Residential,Addition,Improvement,Existing,Townhouse / rowhouse
+975,Residential Improvement Project,Building,1604 - Deck,Townhouse,Residential,Alteration,Improvement,Existing,Townhouse / rowhouse
+976,Residential Improvement Project,Building,1604 - Deck,Townhouse,Residential,New,New,New,Townhouse / rowhouse
+977,Residential Improvement Project,Building,1606 - Addition,Townhouse,Residential,Addition,Improvement,Existing,Townhouse / rowhouse
+978,Residential Improvement Project,Building,1606 - Townhouse,Townhouse,Residential,Alteration,Improvement,Existing,Townhouse / rowhouse
+979,Residential Improvement Project,Building,1606 - Townhouse,Townhouse,Residential,Repair,Improvement,Existing,Townhouse / rowhouse
+980,Residential Improvement Project,Building,1699 - Accessory Building,Townhouse,Residential,New,New,New,Townhouse / rowhouse
+981,Residential Improvement Project,Building,9999 - Unspecified,Unspecified,Residential,Addition,Improvement,Existing,Other
+982,Residential Improvement Project,Building,9999 - Unspecified,Unspecified,Residential,Alteration,Improvement,Existing,Other
+983,Residential Improvement Project,Building,9999 - Unspecified,Unspecified,Residential,New,New,New,Other
+984,Residential Improvement Project,Building,9999 - Unspecified,Unspecified,Residential,Repair,Improvement,Existing,Other
+985,Residential Improvement Project,Building,`1101 - Improvements (Single Family),Unspecified,Residential,Alteration,Improvement,Existing,Other
+986,Single Construction Permit,Building,1106 - Single Family House,Single Family,Residential,New,New,New,Single detached
+987,Single Construction Permit,Building,1108 - Pre-Fab House,Single Family,Residential,New,New,New,Single detached
+988,Single Construction Permit,Building,1406 - Two Family Duplex (Up/Down),Two Family,Residential,New,New,New,Semi-detached / duplex
+989,Single Construction Permit,Building,1407 - Two Family Semi-Detached (1 Unit),Two Family,Residential,New,New,New,Semi-detached / duplex

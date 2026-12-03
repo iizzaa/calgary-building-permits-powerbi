@@ -1,0 +1,62 @@
+table DimDate
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Quarter
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column 'Month Num'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Month Num
+
+	column Month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Num'
+
+	column 'Month Start'
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: Month Start
+
+	/// TRUE for Jan 1 to the data cut-off day in every year (like-for-like YoY)
+	column IsYTDComparable = 
+			VAR Cutoff = CALCULATE ( MAX ( FactPermits[AppliedDate] ), REMOVEFILTERS () )
+			RETURN
+			    MONTH ( DimDate[Date] ) < MONTH ( Cutoff )
+			        || ( MONTH ( DimDate[Date] ) = MONTH ( Cutoff ) && DAY ( DimDate[Date] ) <= DAY ( Cutoff ) )
+		dataType: boolean
+		summarizeBy: none
+
+	partition DimDate = m
+		mode: import
+		source =
+				let
+				    Dates = List.Dates(#date(2016, 1, 1), Duration.Days(#date(2026, 12, 31) - #date(2016, 1, 1)) + 1, #duration(1, 0, 0, 0)),
+				    Base = Table.FromList(Dates, Splitter.SplitByNothing(), type table [Date = date]),
+				    Year = Table.AddColumn(Base, "Year", each Date.Year([Date]), Int64.Type),
+				    Quarter = Table.AddColumn(Year, "Quarter", each "Q" & Text.From(Date.QuarterOfYear([Date])), type text),
+				    MonthNum = Table.AddColumn(Quarter, "Month Num", each Date.Month([Date]), Int64.Type),
+				    Month = Table.AddColumn(MonthNum, "Month", each Date.ToText([Date], "MMM", "en-US"), type text),
+				    MonthStart = Table.AddColumn(Month, "Month Start", each Date.StartOfMonth([Date]), type date)
+				in
+				    MonthStart

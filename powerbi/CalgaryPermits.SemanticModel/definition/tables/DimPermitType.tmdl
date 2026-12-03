@@ -1,0 +1,64 @@
+table DimPermitType
+
+	column PermitTypeKey
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: PermitTypeKey
+
+	column PermitType
+		dataType: string
+		summarizeBy: none
+		sourceColumn: PermitType
+
+	column PermitTypeMapped
+		dataType: string
+		summarizeBy: none
+		sourceColumn: PermitTypeMapped
+
+	column PermitClass
+		dataType: string
+		summarizeBy: none
+		sourceColumn: PermitClass
+
+	column PermitClassGroup
+		dataType: string
+		summarizeBy: none
+		sourceColumn: PermitClassGroup
+
+	column Sector
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Sector
+
+	column WorkClass
+		dataType: string
+		summarizeBy: none
+		sourceColumn: WorkClass
+
+	column WorkClassGroup
+		dataType: string
+		summarizeBy: none
+		sourceColumn: WorkClassGroup
+
+	column WorkClassMapped
+		dataType: string
+		summarizeBy: none
+		sourceColumn: WorkClassMapped
+
+	column HousingForm
+		dataType: string
+		summarizeBy: none
+		sourceColumn: HousingForm
+
+	partition DimPermitType = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_permit_type.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"PermitTypeKey", Int64.Type}, {"PermitType", type text}, {"PermitTypeMapped", type text}, {"PermitClass", type text}, {"PermitClassGroup", type text}, {"Sector", type text}, {"WorkClass", type text}, {"WorkClassGroup", type text}, {"WorkClassMapped", type text}, {"HousingForm", type text}}, "en-US")
+				in
+				    Typed

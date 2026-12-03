@@ -1,0 +1,362 @@
+table FactPermits
+
+	/// Number of permit applications
+	measure Permits = COUNTROWS ( FactPermits )
+		formatString: #,0
+		displayFolder: 1 Core
+
+	/// Sum of applicant-estimated project cost
+	measure 'Est. Construction Value' = SUM ( FactPermits[EstProjectCost] )
+		formatString: $#,0
+		displayFolder: 1 Core
+
+	measure 'Median Project Value' = MEDIAN ( FactPermits[EstProjectCost] )
+		formatString: $#,0
+		displayFolder: 1 Core
+
+	measure 'Avg Value per Permit' = DIVIDE ( [Est. Construction Value], CALCULATE ( [Permits], NOT ISBLANK ( FactPermits[EstProjectCost] ) ) )
+		formatString: $#,0
+		displayFolder: 1 Core
+
+	/// Housing units on all applications
+	measure 'Housing Units' = SUM ( FactPermits[HousingUnits] )
+		formatString: #,0
+		displayFolder: 1 Core
+
+	/// Housing units on permits that were issued, dated by application
+	measure 'Housing Units (Issued)' = CALCULATE ( [Housing Units], NOT ISBLANK ( FactPermits[IssuedDate] ) )
+		formatString: #,0
+		displayFolder: 1 Core
+
+	measure 'Suite Units' = CALCULATE ( [Housing Units (Issued)], DimPermitType[HousingForm] IN { "Secondary suite", "Backyard suite" } )
+		formatString: #,0
+		displayFolder: 1 Core
+
+	measure 'Data As Of' = CALCULATE ( MAX ( FactPermits[AppliedDate] ), REMOVEFILTERS () )
+		formatString: mmm d, yyyy
+		displayFolder: 1 Core
+
+	measure 'Data As Of Label' = "City of Calgary Open Data  ·  permit applications Jan 2016 – " & FORMAT ( [Data As Of], "mmm d, yyyy" )
+		displayFolder: 1 Core
+
+	/// Year used by the YoY cards: the slicer selection, or the latest year
+	measure 'Selected Year' = IF ( HASONEVALUE ( DimDate[Year] ), VALUES ( DimDate[Year] ), YEAR ( [Data As Of] ) )
+		formatString: 0
+		displayFolder: 2 Time
+
+	measure 'Permits YTD' =
+			VAR y = [Selected Year]
+			RETURN
+			    CALCULATE ( [Permits], DimDate[IsYTDComparable] = TRUE (), DimDate[Year] = y )
+		formatString: #,0
+		displayFolder: 2 Time
+
+	measure 'Permits YTD PY' =
+			VAR y = [Selected Year]
+			RETURN
+			    CALCULATE ( [Permits], DimDate[IsYTDComparable] = TRUE (), DimDate[Year] = y - 1 )
+		formatString: #,0
+		displayFolder: 2 Time
+
+	/// Permits: Jan 1 to the data cut-off day, vs the same days a year earlier
+	measure 'Permits YoY %' = DIVIDE ( [Permits YTD] - [Permits YTD PY], [Permits YTD PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Time
+
+	measure 'Units YTD' =
+			VAR y = [Selected Year]
+			RETURN
+			    CALCULATE ( [Housing Units], DimDate[IsYTDComparable] = TRUE (), DimDate[Year] = y )
+		formatString: #,0
+		displayFolder: 2 Time
+
+	measure 'Units YTD PY' =
+			VAR y = [Selected Year]
+			RETURN
+			    CALCULATE ( [Housing Units], DimDate[IsYTDComparable] = TRUE (), DimDate[Year] = y - 1 )
+		formatString: #,0
+		displayFolder: 2 Time
+
+	/// Units: Jan 1 to the data cut-off day, vs the same days a year earlier
+	measure 'Units YoY %' = DIVIDE ( [Units YTD] - [Units YTD PY], [Units YTD PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Time
+
+	measure 'Value YTD' =
+			VAR y = [Selected Year]
+			RETURN
+			    CALCULATE ( [Est. Construction Value], DimDate[IsYTDComparable] = TRUE (), DimDate[Year] = y )
+		formatString: $#,0
+		displayFolder: 2 Time
+
+	measure 'Value YTD PY' =
+			VAR y = [Selected Year]
+			RETURN
+			    CALCULATE ( [Est. Construction Value], DimDate[IsYTDComparable] = TRUE (), DimDate[Year] = y - 1 )
+		formatString: $#,0
+		displayFolder: 2 Time
+
+	/// Value: Jan 1 to the data cut-off day, vs the same days a year earlier
+	measure 'Value YoY %' = DIVIDE ( [Value YTD] - [Value YTD PY], [Value YTD PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Time
+
+	measure 'YoY Label' =
+			VAR y = [Selected Year]
+			RETURN
+			    "YTD (Jan 1 – " & FORMAT ( [Data As Of], "mmm d" ) & ") " & y & " vs " & ( y - 1 )
+		displayFolder: 2 Time
+
+	/// Rolling 12-month average of monthly applications
+	measure 'Permits 12M Avg' =
+			VAR LastDay = MAX ( DimDate[Date] )
+			RETURN
+			    IF (
+			        LastDay <= [Data As Of] && LastDay >= DATE ( 2016, 12, 31 ),
+			        DIVIDE ( CALCULATE ( [Permits], DATESINPERIOD ( DimDate[Date], LastDay, -12, MONTH ) ), 12 )
+			    )
+		formatString: #,0
+		displayFolder: 2 Time
+
+	measure 'Median Days to Issue' = MEDIAN ( FactPermits[DaysToIssue] )
+		formatString: 0
+		displayFolder: 3 Processing
+
+	measure 'P90 Days to Issue' = PERCENTILE.INC ( FactPermits[DaysToIssue], 0.9 )
+		formatString: 0
+		displayFolder: 3 Processing
+
+	measure '% Issued Within 30 Days' =
+			DIVIDE (
+			    CALCULATE ( [Permits], FactPermits[DaysToIssue] <= 30, NOT ISBLANK ( FactPermits[DaysToIssue] ) ),
+			    CALCULATE ( [Permits], NOT ISBLANK ( FactPermits[DaysToIssue] ) )
+			)
+		formatString: 0.0%
+		displayFolder: 3 Processing
+
+	measure 'Median Days to Complete' = MEDIAN ( FactPermits[DaysToComplete] )
+		formatString: 0
+		displayFolder: 3 Processing
+
+	measure 'Open Permits' = CALCULATE ( [Permits], DimStatus[StatusGroup] = "In review / on hold" )
+		formatString: #,0
+		displayFolder: 3 Processing
+
+	measure 'Cancellation Rate' = DIVIDE ( CALCULATE ( [Permits], DimStatus[StatusGroup] = "Cancelled / refused / expired" ), [Permits] )
+		formatString: 0.0%
+		displayFolder: 3 Processing
+
+	/// Uses the inactive IssuedDate relationship (role-playing date)
+	measure 'Permits Issued (by issue date)' = CALCULATE ( [Permits], USERELATIONSHIP ( FactPermits[IssuedDate], DimDate[Date] ) )
+		formatString: #,0
+		displayFolder: 3 Processing
+
+	measure 'Permits Completed (by completion date)' = CALCULATE ( [Permits], USERELATIONSHIP ( FactPermits[CompletedDate], DimDate[Date] ) )
+		formatString: #,0
+		displayFolder: 3 Processing
+
+	measure 'Net Intake' = [Permits] - [Permits Issued (by issue date)]
+		formatString: #,0
+		displayFolder: 3 Processing
+
+	/// Community centroid (median permit location)
+	measure 'Map Latitude' = AVERAGE ( DimCommunity[Latitude] )
+		formatString: 0.0000
+		displayFolder: 4 Geography
+
+	measure 'Map Longitude' = AVERAGE ( DimCommunity[Longitude] )
+		formatString: 0.0000
+		displayFolder: 4 Geography
+
+	measure 'Population (2019)' = SUM ( DimCommunity[Population2019] )
+		formatString: #,0
+		displayFolder: 4 Geography
+
+	measure 'Units per 1,000 Residents' = DIVIDE ( [Housing Units (Issued)], [Population (2019)] ) * 1000
+		formatString: #,0.0
+		displayFolder: 4 Geography
+
+	measure 'Share of City Units %' = DIVIDE ( [Housing Units (Issued)], CALCULATE ( [Housing Units (Issued)], REMOVEFILTERS ( DimCommunity ) ) )
+		formatString: 0.0%
+		displayFolder: 4 Geography
+
+	measure 'Community Rank (Permits)' =
+			IF (
+			    ISINSCOPE ( DimCommunity[CommunityName] ),
+			    RANKX ( ALLSELECTED ( DimCommunity[CommunityName] ), [Permits], , DESC, DENSE )
+			)
+		formatString: 0
+		displayFolder: 4 Geography
+
+	measure 'Community Rank (Units)' =
+			IF (
+			    ISINSCOPE ( DimCommunity[CommunityName] ),
+			    RANKX ( ALLSELECTED ( DimCommunity[CommunityName] ), [Housing Units (Issued)], , DESC, DENSE )
+			)
+		formatString: 0
+		displayFolder: 4 Geography
+
+	measure 'Value Share %' = DIVIDE ( [Est. Construction Value], CALCULATE ( [Est. Construction Value], ALLSELECTED ( DimPermitType ) ) )
+		formatString: 0.0%
+		displayFolder: 5 Investment
+
+	measure 'Large Projects ($10M+)' = CALCULATE ( [Permits], FactPermits[EstProjectCost] >= 10000000 )
+		formatString: #,0
+		displayFolder: 5 Investment
+
+	measure 'Large Project Value Share %' = DIVIDE ( CALCULATE ( [Est. Construction Value], FactPermits[EstProjectCost] >= 10000000 ), [Est. Construction Value] )
+		formatString: 0.0%
+		displayFolder: 5 Investment
+
+	/// Estimated cost per housing unit on new residential permits
+	measure 'Value per New Housing Unit' =
+			VAR NewHousing =
+			    FILTER (
+			        FactPermits,
+			        FactPermits[HousingUnits] > 0
+			            && NOT ISBLANK ( FactPermits[EstProjectCost] )
+			            && RELATED ( DimPermitType[WorkClassGroup] ) = "New"
+			    )
+			RETURN
+			    DIVIDE ( SUMX ( NewHousing, FactPermits[EstProjectCost] ), SUMX ( NewHousing, FactPermits[HousingUnits] ) )
+		formatString: $#,0
+		displayFolder: 5 Investment
+
+	measure 'Contractor Rank' =
+			IF (
+			    ISINSCOPE ( FactPermits[Contractor] ),
+			    RANKX ( ALLSELECTED ( FactPermits[Contractor] ), [Est. Construction Value], , DESC, DENSE )
+			)
+		formatString: 0
+		displayFolder: 5 Investment
+
+	column PermitNum
+		dataType: string
+		summarizeBy: none
+		sourceColumn: PermitNum
+
+	column AppliedDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: AppliedDate
+
+	column IssuedDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: IssuedDate
+
+	column CompletedDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: CompletedDate
+
+	column PermitTypeKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: PermitTypeKey
+
+	column CommunityCode
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CommunityCode
+
+	column Status
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Status
+
+	column Contractor
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Contractor
+
+	column HousingUnits
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: HousingUnits
+
+	column EstProjectCost
+		dataType: decimal
+		formatString: $#,0
+		summarizeBy: sum
+		sourceColumn: EstProjectCost
+
+	column TotalSqFt
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: TotalSqFt
+
+	column DaysToIssue
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: DaysToIssue
+
+	column DaysToComplete
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: DaysToComplete
+
+	column WeeksToIssue
+		dataType: string
+		summarizeBy: none
+		sourceColumn: WeeksToIssue
+		sortByColumn: WeeksToIssueSort
+
+	column WeeksToIssueSort
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: WeeksToIssueSort
+
+	column CostBand
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CostBand
+		sortByColumn: CostBandSort
+
+	column CostBandSort
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: CostBandSort
+
+	column Latitude
+		dataType: double
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Latitude
+
+	column Longitude
+		dataType: double
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Longitude
+
+	partition FactPermits = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "fact_permits.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {
+				        {"AppliedDate", type date}, {"IssuedDate", type date}, {"CompletedDate", type date},
+				        {"PermitTypeKey", Int64.Type}, {"HousingUnits", Int64.Type}, {"EstProjectCost", Currency.Type},
+				        {"TotalSqFt", Int64.Type}, {"DaysToIssue", Int64.Type}, {"DaysToComplete", Int64.Type},
+				        {"WeeksToIssueSort", Int64.Type}, {"Latitude", type number}, {"Longitude", type number}}),
+				    // cost bands are stored as "3 $100K-500K": split the prefix into a sort column
+				    SortCol = Table.AddColumn(Typed, "CostBandSort", each Number.From(Text.Start([CostBand], 1)), Int64.Type),
+				    Label = Table.TransformColumns(SortCol, {{"CostBand", each Text.AfterDelimiter(_, " "), type text}})
+				in
+				    Label

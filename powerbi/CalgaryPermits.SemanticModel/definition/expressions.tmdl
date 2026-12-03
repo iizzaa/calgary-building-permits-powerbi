@@ -1,0 +1,1 @@
+expression DataFolder = "C:\Projects\calgary-building-permits-powerbi\data\model\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

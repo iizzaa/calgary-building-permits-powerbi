@@ -1,0 +1,72 @@
+table DimCommunity
+
+	column CommunityCode
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: CommunityCode
+
+	column CommunityName
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CommunityName
+
+	column CitySector
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CitySector
+
+	column CommunityClass
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CommunityClass
+
+	column EraBuilt
+		dataType: string
+		summarizeBy: none
+		sourceColumn: EraBuilt
+
+	column GrowthStage
+		dataType: string
+		summarizeBy: none
+		sourceColumn: GrowthStage
+
+	column Population2019
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Population2019
+
+	column Dwellings2019
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Dwellings2019
+
+	column Latitude
+		dataType: double
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Latitude
+
+	column Longitude
+		dataType: double
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Longitude
+
+	column MapLocation
+		dataType: string
+		dataCategory: Place
+		summarizeBy: none
+		sourceColumn: MapLocation
+
+	partition DimCommunity = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_community.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"CommunityCode", type text}, {"CommunityName", type text}, {"CitySector", type text}, {"CommunityClass", type text}, {"EraBuilt", type text}, {"GrowthStage", type text}, {"Population2019", Int64.Type}, {"Dwellings2019", Int64.Type}, {"Latitude", type number}, {"Longitude", type number}, {"MapLocation", type text}}, "en-US")
+				in
+				    Typed
